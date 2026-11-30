@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "30 Nov 2026, 06:23 PM IST",
+  "lastUpdated": "30 Nov 2026, 08:38 PM IST",
   "totalScanned": 39,
   "stocks": [
     {
@@ -110,9 +110,9 @@
         },
         {
           "ticker": "ICICIBANK",
-          "headline": "ICICI Bank Ltd. Share Price Today - ICICI Bank Ltd. Stock Price Live NSE/BSE",
-          "source": "CNBC TV18",
-          "time": "Fri, 27 Nov 2026",
+          "headline": "ICICI Bank Share Price Today Live NSE/BSE Graph & Chart",
+          "source": "Kotak Neo",
+          "time": "Sat, 17 Jan 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -141,16 +141,16 @@
       "news": [
         {
           "ticker": "INFY",
-          "headline": "INFY Forecast \u2014 Price Target \u2014 Prediction for 2027",
-          "source": "TradingView",
-          "time": "Thu, 25 Jun 2026",
+          "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
+          "source": "Yahoo Finance UK",
+          "time": "Fri, 27 Nov 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "INFY",
-          "headline": "Infosys Ltd. Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE",
-          "source": "CNBC TV18",
-          "time": "Sat, 03 Jan 2026",
+          "headline": "INFY Option Chain: Live NSE Option Chain Data, OI & Price",
+          "source": "Kotak Neo",
+          "time": "Fri, 27 Nov 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -217,17 +217,17 @@
       "news": [
         {
           "ticker": "BHARTIARTL",
-          "headline": "Bharti Airtel Ltd. Share Price Today - Bharti Airtel Ltd. Stock Price Live NSE/BSE",
-          "source": "CNBC TV18",
-          "time": "Fri, 27 Nov 2026",
-          "sentiment": "NEUTRAL"
+          "headline": "Bharti Airtel hits over 4-month low, down 2%; what's making Street nervous?",
+          "source": "Business Standard",
+          "time": "Fri, 27 Feb 2026",
+          "sentiment": "NEGATIVE"
         },
         {
           "ticker": "BHARTIARTL",
-          "headline": "Bharti Airtel Stock Price Forecast. Should You Buy BHARTIARTL.NS?",
-          "source": "StockInvest.us",
-          "time": "Fri, 27 Nov 2026",
-          "sentiment": "POSITIVE"
+          "headline": "Bharti Airtel Records Rs. 135.42 Crore Block Trade on NSE at Rs. 1925.60 Per Share",
+          "source": "scanx.trade",
+          "time": "Tue, 24 Feb 2026",
+          "sentiment": "NEUTRAL"
         }
       ]
     },
@@ -293,16 +293,16 @@
       "news": [
         {
           "ticker": "AXISBANK",
-          "headline": "AXISBANK Share Price Today - Axis Bank on NSE/BSE",
-          "source": "scanx.trade",
-          "time": "Sat, 28 Nov 2026",
+          "headline": "Axis Bank Reiterates 3.8% Net Interest Margin Goal and 16-18% ROE Target; Shares Rise 2.43%",
+          "source": "HDFC Sky",
+          "time": "Mon, 30 Nov 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "AXISBANK",
-          "headline": "HDFC Bank Share Price - Live NSE: HDFCBANK Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Mon, 30 Nov 2026",
+          "headline": "Why Axis Bank Share Price Fell Over 5% Despite Strong Q1 FY27 Results? Key Reasons Explained",
+          "source": "India Infoline",
+          "time": "Mon, 20 Jul 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -331,17 +331,17 @@
       "news": [
         {
           "ticker": "KOTAKBANK",
-          "headline": "Tech Mahindra Shares Fall Nearly 50% in a Day? Here's Why the Drop Is Linked to Its 1:1 Bonus Issue",
-          "source": "Kotak Neo",
-          "time": "Mon, 30 Nov 2026",
-          "sentiment": "NEGATIVE"
+          "headline": "Kotak Mahindra Bank Ltd (KOTAKBANK-NS) Share Price Today, Live Chart and News",
+          "source": "TechGraph",
+          "time": "Mon, 23 Nov 2026",
+          "sentiment": "NEUTRAL"
         },
         {
           "ticker": "KOTAKBANK",
-          "headline": "Here's Why Kotak Mahindra Bank (NSE:KOTAKBANK) Has Caught The Eye Of Investors",
-          "source": "Simply Wall St",
-          "time": "Tue, 18 Aug 2026",
-          "sentiment": "NEUTRAL"
+          "headline": "SBI, Axis, Kotak Mahindra rise up to 3%: Read why banking stocks are gaining today",
+          "source": "India Infoline",
+          "time": "Fri, 09 Oct 2026",
+          "sentiment": "POSITIVE"
         }
       ]
     },
@@ -577,17 +577,17 @@
   "newsFeed": [
     {
       "ticker": "RELIANCE",
-      "headline": "Reliance Industries (NSEI:RELIANCE) Stock Forecast & Analyst Predictions",
-      "source": "Simply Wall St",
+      "headline": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com",
+      "source": "NSE",
       "time": "Fri, 27 Nov 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "RELIANCE",
-      "headline": "Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited",
-      "source": "Facebook",
-      "time": "Tue, 27 Oct 2026",
-      "sentiment": "NEUTRAL"
+      "headline": "NIFTY50 jumps 12% in November, best monthly gain in six years; what makes this rally special?",
+      "source": "Upstox",
+      "time": "Mon, 30 Nov 2026",
+      "sentiment": "POSITIVE"
     },
     {
       "ticker": "HDFCBANK",
@@ -612,23 +612,23 @@
     },
     {
       "ticker": "ICICIBANK",
-      "headline": "ICICI Bank Ltd. Share Price Today - ICICI Bank Ltd. Stock Price Live NSE/BSE",
-      "source": "CNBC TV18",
+      "headline": "ICICI Bank Share Price Today Live NSE/BSE Graph & Chart",
+      "source": "Kotak Neo",
+      "time": "Sat, 17 Jan 2026",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "ticker": "INFY",
+      "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
       "time": "Fri, 27 Nov 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "INFY",
-      "headline": "INFY Forecast \u2014 Price Target \u2014 Prediction for 2027",
-      "source": "TradingView",
-      "time": "Thu, 25 Jun 2026",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "ticker": "INFY",
-      "headline": "Infosys Ltd. Share Price Today - Infosys Ltd. Stock Price Live NSE/BSE",
-      "source": "CNBC TV18",
-      "time": "Sat, 03 Jan 2026",
+      "headline": "INFY Option Chain: Live NSE Option Chain Data, OI & Price",
+      "source": "Kotak Neo",
+      "time": "Fri, 27 Nov 2026",
       "sentiment": "NEUTRAL"
     },
     {
@@ -647,17 +647,17 @@
     },
     {
       "ticker": "SBIN",
+      "headline": "Bank Shares Rebound Up to 3% as Bank Nifty Reclaims 64,000; 3 Factors Behind Monday\u2019s Rally",
+      "source": "Kotak Neo",
+      "time": "Mon, 30 Nov 2026",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "ticker": "SBIN",
       "headline": "December 2026 bank holidays: Banks to stay closed on these dates this month",
       "source": "Business Standard",
       "time": "Mon, 30 Nov 2026",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "ticker": "SBIN",
-      "headline": "India stocks higher at close of trade; Nifty 50 up 2.12%",
-      "source": "Investing.com",
-      "time": "Mon, 30 Nov 2026",
-      "sentiment": "POSITIVE"
     }
   ]
 }

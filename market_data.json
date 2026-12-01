@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "02 Dec 2026, 01:51 AM IST",
+  "lastUpdated": "02 Dec 2026, 03:56 AM IST",
   "totalScanned": 39,
   "stocks": [
     {
@@ -65,16 +65,16 @@
       "news": [
         {
           "ticker": "TITAN",
-          "headline": "Titan Company Share Price",
-          "source": "Upstox",
-          "time": "Sat, 28 Nov 2026",
-          "sentiment": "NEUTRAL"
+          "headline": "Titan share price gains 2% after strong Q1; brokerages see up to 21% upside",
+          "source": "Business Standard",
+          "time": "Mon, 10 Aug 2026",
+          "sentiment": "POSITIVE"
         },
         {
           "ticker": "TITAN",
-          "headline": "Titan (NSEI:TITAN) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "time": "Sun, 15 Nov 2026",
+          "headline": "TITAN Forecast \u2014 Price Target \u2014 Prediction for 2027",
+          "source": "TradingView",
+          "time": "Thu, 25 Jun 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -103,16 +103,16 @@
       "news": [
         {
           "ticker": "ICICIBANK",
-          "headline": "ICICI Bank Share Price Today, ICICI Bank Stock Price Live NSE/BSE Updates",
-          "source": "The Economic Times",
-          "time": "Sun, 29 Nov 2026",
+          "headline": "ICICI Bank Share Price - Live NSE: ICICIBANK Stock Price & Chart",
+          "source": "Upstox",
+          "time": "Tue, 01 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "ICICIBANK",
-          "headline": "ICICI Bank Share Price - Live NSE: ICICIBANK Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Tue, 01 Dec 2026",
+          "headline": "ICICI Bank Share Price Today, ICICI Bank Stock Price Live NSE/BSE Updates",
+          "source": "The Economic Times",
+          "time": "Sun, 29 Nov 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -143,14 +143,14 @@
           "ticker": "INFY",
           "headline": "Infosys Share Price - Live NSE: INFY Stock Price & Chart",
           "source": "Upstox",
-          "time": "Mon, 30 Nov 2026",
+          "time": "Tue, 01 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "INFY",
-          "headline": "INFY Forecast \u2014 Price Target \u2014 Prediction for 2027",
-          "source": "TradingView",
-          "time": "Thu, 25 Jun 2026",
+          "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
+          "source": "Yahoo Finance UK",
+          "time": "Fri, 27 Nov 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -224,10 +224,10 @@
         },
         {
           "ticker": "BHARTIARTL",
-          "headline": "Bharti Airtel hits over 4-month low, down 2%; what's making Street nervous?",
-          "source": "Business Standard",
-          "time": "Fri, 27 Feb 2026",
-          "sentiment": "NEGATIVE"
+          "headline": "Bharti Airtel Stock Price Forecast. Should You Buy BHARTIARTL.NS?",
+          "source": "StockInvest.us",
+          "time": "Fri, 27 Nov 2026",
+          "sentiment": "POSITIVE"
         }
       ]
     },
@@ -293,17 +293,17 @@
       "news": [
         {
           "ticker": "AXISBANK",
+          "headline": "AXISBANK Share Price Today - Axis Bank on NSE/BSE",
+          "source": "scanx.trade",
+          "time": "Sat, 28 Nov 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "AXISBANK",
           "headline": "Axis Bank shares rise 2% despite weak market mood; what's driving gains?",
           "source": "Business Standard",
           "time": "Tue, 01 Dec 2026",
           "sentiment": "POSITIVE"
-        },
-        {
-          "ticker": "AXISBANK",
-          "headline": "Axis Bank Reiterates 3.8% Net Interest Margin Goal and 16-18% ROE Target; Shares Rise 2.43%",
-          "source": "HDFC Sky",
-          "time": "Mon, 30 Nov 2026",
-          "sentiment": "NEUTRAL"
         }
       ]
     },
@@ -331,15 +331,15 @@
       "news": [
         {
           "ticker": "KOTAKBANK",
-          "headline": "ICICI Bank Share Price - Live NSE: ICICIBANK Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Tue, 01 Dec 2026",
+          "headline": "Mahanadi Coalfields Share Price Today Live NSE/BSE Graph & Chart",
+          "source": "Kotak Neo",
+          "time": "Fri, 27 Nov 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "KOTAKBANK",
-          "headline": "Mahanadi Coalfields Share Price Today Live NSE/BSE Graph & Chart",
-          "source": "Kotak Neo",
+          "headline": "Kotak Mahindra Bank (NSEI:KOTAKBANK) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
           "time": "Fri, 27 Nov 2026",
           "sentiment": "NEUTRAL"
         }
@@ -369,16 +369,16 @@
       "news": [
         {
           "ticker": "SUNPHARMA",
-          "headline": "Sun Pharmaceutical Industries (NSEI:SUNPHARMA) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "time": "Mon, 23 Nov 2026",
+          "headline": "SUNPHARMA Forecast \u2014 Price Target \u2014 Prediction for 2027",
+          "source": "TradingView",
+          "time": "Thu, 25 Jun 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "SUNPHARMA",
-          "headline": "SUNPHARMA Forecast \u2014 Price Target \u2014 Prediction for 2027",
-          "source": "TradingView",
-          "time": "Thu, 25 Jun 2026",
+          "headline": "Sun Pharmaceutical Industries (NSEI:SUNPHARMA) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "time": "Mon, 23 Nov 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -490,10 +490,10 @@
         },
         {
           "ticker": "TATASTEEL",
-          "headline": "\u2018APL Apollo deal is earnings dilutive\u2019: HSBC downgrades Tata Steel to \u2018Hold\u2019, slashes target price...",
-          "source": "Moneycontrol.com",
-          "time": "Mon, 30 Nov 2026",
-          "sentiment": "NEGATIVE"
+          "headline": "Why Tata Steel Shares Crashed 8% After APL Apollo Deal",
+          "source": "Equitypandit",
+          "time": "Tue, 24 Nov 2026",
+          "sentiment": "NEUTRAL"
         }
       ]
     },
@@ -528,9 +528,9 @@
         },
         {
           "ticker": "HAL",
-          "headline": "Hindustan Aeronautics Limited (HAL) Share Price Forecast: 7-Year Backlog, Tejas Risk, Aug 7 Earnings",
-          "source": "TradingKey",
-          "time": "Tue, 21 Jul 2026",
+          "headline": "HAL Forecast \u2014 Price Target \u2014 Prediction for 2027",
+          "source": "TradingView",
+          "time": "Thu, 25 Jun 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -579,35 +579,28 @@
       "ticker": "RELIANCE",
       "headline": "Reliance Industries Share Price - Live NSE: RELIANCE Stock Price & Chart",
       "source": "Upstox",
-      "time": "Mon, 30 Nov 2026",
+      "time": "Tue, 01 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "RELIANCE",
-      "headline": "Weekly Review: Reliance Industries, HDFC Bank and TCS Record Significant Market Cap Gains Despite Market Decline",
-      "source": "Hindusthan Samachar English",
-      "time": "Sun, 29 Nov 2026",
-      "sentiment": "POSITIVE"
-    },
-    {
-      "ticker": "HDFCBANK",
-      "headline": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "time": "Tue, 01 Dec 2026",
+      "headline": "Reliance Industries (NSEI:RELIANCE) Stock Forecast & Analyst Predictions",
+      "source": "Simply Wall St",
+      "time": "Sat, 28 Nov 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "HDFCBANK",
       "headline": "HDFC Bank Share Price - Live NSE: HDFCBANK Stock Price & Chart",
       "source": "Upstox",
-      "time": "Mon, 30 Nov 2026",
+      "time": "Tue, 01 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
-      "ticker": "ICICIBANK",
-      "headline": "ICICI Bank Share Price Today, ICICI Bank Stock Price Live NSE/BSE Updates",
-      "source": "The Economic Times",
-      "time": "Sun, 29 Nov 2026",
+      "ticker": "HDFCBANK",
+      "headline": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "time": "Tue, 01 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
@@ -618,17 +611,24 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "ticker": "INFY",
-      "headline": "Infosys Share Price - Live NSE: INFY Stock Price & Chart",
-      "source": "Upstox",
-      "time": "Mon, 30 Nov 2026",
+      "ticker": "ICICIBANK",
+      "headline": "ICICI Bank Share Price Today, ICICI Bank Stock Price Live NSE/BSE Updates",
+      "source": "The Economic Times",
+      "time": "Sun, 29 Nov 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "INFY",
-      "headline": "INFY Forecast \u2014 Price Target \u2014 Prediction for 2027",
-      "source": "TradingView",
-      "time": "Thu, 25 Jun 2026",
+      "headline": "Infosys Share Price - Live NSE: INFY Stock Price & Chart",
+      "source": "Upstox",
+      "time": "Tue, 01 Dec 2026",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "ticker": "INFY",
+      "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "time": "Fri, 27 Nov 2026",
       "sentiment": "NEUTRAL"
     },
     {
@@ -647,17 +647,17 @@
     },
     {
       "ticker": "SBIN",
-      "headline": "SBI Funds Mgt Share Price, SBI Funds Mgt Stock Price, SBI Funds Management Ltd. Stock Price, Share Price, Live BSE/NSE, SBI Funds Management Ltd. Bids Offers. Buy/Sell SBI Funds Management Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News",
-      "source": "Moneycontrol.com",
+      "headline": "Max Estates gets BSE, NSE in-principle nod for \u20b9597.50 share swap",
+      "source": "scanx.trade",
       "time": "Tue, 01 Dec 2026",
-      "sentiment": "POSITIVE"
+      "sentiment": "NEUTRAL"
     },
     {
       "ticker": "SBIN",
-      "headline": "SBIN Outlook for the Week (November 30, 2026 \u2013 December 04, 2026)",
-      "source": "Equitypandit",
-      "time": "Fri, 27 Nov 2026",
-      "sentiment": "NEUTRAL"
+      "headline": "India shares lower at close of trade; Nifty 50 down 0.98%",
+      "source": "Investing.com India",
+      "time": "Tue, 01 Dec 2026",
+      "sentiment": "NEGATIVE"
     }
   ]
 }

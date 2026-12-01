@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "30 Nov 2026, 08:38 PM IST",
+  "lastUpdated": "02 Dec 2026, 01:51 AM IST",
   "totalScanned": 39,
   "stocks": [
     {
@@ -17,9 +17,9 @@
       "strategy": "Long Call / Bull Call Spread",
       "volRatio": 1.79,
       "rsi": 53.4,
-      "ema20": 1790.65,
+      "ema20": 1799.83,
       "reasons": [
-        "Trading above EMA (\u20b91790.7) with positive bias",
+        "Trading above EMA (\u20b91799.8) with positive bias",
         "Volume 1.8x vs recent average",
         "Tight range compression before potential expansion",
         "RSI at 53 supporting bullish momentum"
@@ -27,17 +27,17 @@
       "news": [
         {
           "ticker": "CHOLAFIN",
-          "headline": "Cholamandalam In & Fin Co Share Price - Live NSE: CHOLAFIN Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Fri, 27 Nov 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "CHOLAFIN",
           "headline": "Cholamandalam Inv stock gains 3%; Motilal Oswal retains Buy for 21% upside",
           "source": "Business Standard",
           "time": "Thu, 16 Apr 2026",
           "sentiment": "POSITIVE"
+        },
+        {
+          "ticker": "CHOLAFIN",
+          "headline": "Here's Why Cholamandalam Investment and Finance (NSE:CHOLAFIN) Has Caught The Eye Of Investors",
+          "source": "Simply Wall St",
+          "time": "Fri, 11 Sep 2026",
+          "sentiment": "NEUTRAL"
         }
       ]
     },
@@ -56,9 +56,9 @@
       "strategy": "Long Call / Bull Call Spread",
       "volRatio": 1.42,
       "rsi": 32.8,
-      "ema20": 4695.08,
+      "ema20": 4703.45,
       "reasons": [
-        "Trading above EMA (\u20b94695.1) with positive bias",
+        "Trading above EMA (\u20b94703.4) with positive bias",
         "Volume 1.4x vs recent average",
         "Tight range compression before potential expansion"
       ],
@@ -94,25 +94,25 @@
       "strategy": "Long Call / Bull Call Spread",
       "volRatio": 1.47,
       "rsi": 65.7,
-      "ema20": 1567.77,
+      "ema20": 1570.25,
       "reasons": [
-        "Trading above EMA (\u20b91567.8) with positive bias",
+        "Trading above EMA (\u20b91570.3) with positive bias",
         "Volume 1.5x vs recent average",
         "RSI at 66 supporting bullish momentum"
       ],
       "news": [
         {
           "ticker": "ICICIBANK",
-          "headline": "ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history",
-          "source": "Yahoo Finance Singapore",
+          "headline": "ICICI Bank Share Price Today, ICICI Bank Stock Price Live NSE/BSE Updates",
+          "source": "The Economic Times",
           "time": "Sun, 29 Nov 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "ICICIBANK",
-          "headline": "ICICI Bank Share Price Today Live NSE/BSE Graph & Chart",
-          "source": "Kotak Neo",
-          "time": "Sat, 17 Jan 2026",
+          "headline": "ICICI Bank Share Price - Live NSE: ICICIBANK Stock Price & Chart",
+          "source": "Upstox",
+          "time": "Tue, 01 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -130,27 +130,27 @@
       "stopLoss": "\u20b91153.5",
       "optionIdea": "1180 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 2.01,
+      "volRatio": 2.02,
       "rsi": 50.6,
-      "ema20": 1144.22,
+      "ema20": 1140.91,
       "reasons": [
-        "Trading above EMA (\u20b91144.2) with positive bias",
+        "Trading above EMA (\u20b91140.9) with positive bias",
         "Volume 2.0x vs recent average",
         "RSI at 51 supporting bullish momentum"
       ],
       "news": [
         {
           "ticker": "INFY",
-          "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
-          "source": "Yahoo Finance UK",
-          "time": "Fri, 27 Nov 2026",
+          "headline": "Infosys Share Price - Live NSE: INFY Stock Price & Chart",
+          "source": "Upstox",
+          "time": "Mon, 30 Nov 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "INFY",
-          "headline": "INFY Option Chain: Live NSE Option Chain Data, OI & Price",
-          "source": "Kotak Neo",
-          "time": "Fri, 27 Nov 2026",
+          "headline": "INFY Forecast \u2014 Price Target \u2014 Prediction for 2027",
+          "source": "TradingView",
+          "time": "Thu, 25 Jun 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -170,25 +170,25 @@
       "strategy": "Long Call / Bull Call Spread",
       "volRatio": 1.47,
       "rsi": 59.2,
-      "ema20": 2489.21,
+      "ema20": 2489.9,
       "reasons": [
-        "Trading above EMA (\u20b92489.2) with positive bias",
+        "Trading above EMA (\u20b92489.9) with positive bias",
         "Volume 1.5x vs recent average",
         "RSI at 59 supporting bullish momentum"
       ],
       "news": [
         {
           "ticker": "TCS",
-          "headline": "Tata Consultancy Services Limited (TCS.NS) Stock Price, News, Quote & History",
-          "source": "Yahoo! Finance Canada",
-          "time": "Thu, 26 Nov 2026",
-          "sentiment": "NEUTRAL"
+          "headline": "TCS share price surges 28% in October, hits over 7-month high; here's why",
+          "source": "Business Standard",
+          "time": "Fri, 23 Oct 2026",
+          "sentiment": "POSITIVE"
         },
         {
           "ticker": "TCS",
-          "headline": "Tata Consultancy Services (NSEI:TCS) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "time": "Fri, 27 Nov 2026",
+          "headline": "Tata Consultancy Services Shares Climb 4% As Q1 Earnings Exceed Estimates",
+          "source": "HDFC Sky",
+          "time": "Fri, 10 Jul 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -206,28 +206,28 @@
       "stopLoss": "\u20b92063.0",
       "optionIdea": "2150 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 1.79,
+      "volRatio": 1.8,
       "rsi": 55.3,
-      "ema20": 2093.02,
+      "ema20": 2097.52,
       "reasons": [
-        "Trading above EMA (\u20b92093.0) with positive bias",
+        "Trading above EMA (\u20b92097.5) with positive bias",
         "Volume 1.8x vs recent average",
         "RSI at 55 supporting bullish momentum"
       ],
       "news": [
         {
           "ticker": "BHARTIARTL",
+          "headline": "Bharti Airtel Share Price - Live NSE: BHARTIARTL Stock Price & Chart",
+          "source": "Upstox",
+          "time": "Mon, 30 Nov 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "BHARTIARTL",
           "headline": "Bharti Airtel hits over 4-month low, down 2%; what's making Street nervous?",
           "source": "Business Standard",
           "time": "Fri, 27 Feb 2026",
           "sentiment": "NEGATIVE"
-        },
-        {
-          "ticker": "BHARTIARTL",
-          "headline": "Bharti Airtel Records Rs. 135.42 Crore Block Trade on NSE at Rs. 1925.60 Per Share",
-          "source": "scanx.trade",
-          "time": "Tue, 24 Feb 2026",
-          "sentiment": "NEUTRAL"
         }
       ]
     },
@@ -246,25 +246,25 @@
       "strategy": "Long Call / Bull Call Spread",
       "volRatio": 1.3,
       "rsi": 57.6,
-      "ema20": 4101.45,
+      "ema20": 4115.18,
       "reasons": [
-        "Trading above EMA (\u20b94101.5) with positive bias",
+        "Trading above EMA (\u20b94115.2) with positive bias",
         "Volume 1.3x vs recent average",
         "RSI at 58 supporting bullish momentum"
       ],
       "news": [
         {
           "ticker": "LT",
-          "headline": "Larsen & Toubro Share Price - Live NSE: LT Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Fri, 27 Nov 2026",
+          "headline": "L&T Share Price Today Live NSE/BSE Graph & Chart",
+          "source": "Kotak Neo",
+          "time": "Sat, 17 Jan 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "LT",
-          "headline": "Larsen & Toubro (NSEI:LT) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "time": "Fri, 27 Nov 2026",
+          "headline": "LT Forecast \u2014 Price Target \u2014 Prediction for 2027",
+          "source": "TradingView",
+          "time": "Thu, 25 Jun 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -282,27 +282,27 @@
       "stopLoss": "\u20b91385.8",
       "optionIdea": "1400 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 1.25,
+      "volRatio": 1.26,
       "rsi": 60.5,
-      "ema20": 1345.63,
+      "ema20": 1347.68,
       "reasons": [
-        "Trading above EMA (\u20b91345.6) with positive bias",
+        "Trading above EMA (\u20b91347.7) with positive bias",
         "Volume 1.3x vs recent average",
         "RSI at 60 supporting bullish momentum"
       ],
       "news": [
         {
           "ticker": "AXISBANK",
-          "headline": "Axis Bank Reiterates 3.8% Net Interest Margin Goal and 16-18% ROE Target; Shares Rise 2.43%",
-          "source": "HDFC Sky",
-          "time": "Mon, 30 Nov 2026",
-          "sentiment": "NEUTRAL"
+          "headline": "Axis Bank shares rise 2% despite weak market mood; what's driving gains?",
+          "source": "Business Standard",
+          "time": "Tue, 01 Dec 2026",
+          "sentiment": "POSITIVE"
         },
         {
           "ticker": "AXISBANK",
-          "headline": "Why Axis Bank Share Price Fell Over 5% Despite Strong Q1 FY27 Results? Key Reasons Explained",
-          "source": "India Infoline",
-          "time": "Mon, 20 Jul 2026",
+          "headline": "Axis Bank Reiterates 3.8% Net Interest Margin Goal and 16-18% ROE Target; Shares Rise 2.43%",
+          "source": "HDFC Sky",
+          "time": "Mon, 30 Nov 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -322,26 +322,26 @@
       "strategy": "Long Call / Bull Call Spread",
       "volRatio": 1.71,
       "rsi": 68.2,
-      "ema20": 492.63,
+      "ema20": 493.01,
       "reasons": [
-        "Trading above EMA (\u20b9492.6) with positive bias",
+        "Trading above EMA (\u20b9493.0) with positive bias",
         "Volume 1.7x vs recent average",
         "RSI at 68 supporting bullish momentum"
       ],
       "news": [
         {
           "ticker": "KOTAKBANK",
-          "headline": "Kotak Mahindra Bank Ltd (KOTAKBANK-NS) Share Price Today, Live Chart and News",
-          "source": "TechGraph",
-          "time": "Mon, 23 Nov 2026",
+          "headline": "ICICI Bank Share Price - Live NSE: ICICIBANK Stock Price & Chart",
+          "source": "Upstox",
+          "time": "Tue, 01 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "KOTAKBANK",
-          "headline": "SBI, Axis, Kotak Mahindra rise up to 3%: Read why banking stocks are gaining today",
-          "source": "India Infoline",
-          "time": "Fri, 09 Oct 2026",
-          "sentiment": "POSITIVE"
+          "headline": "Mahanadi Coalfields Share Price Today Live NSE/BSE Graph & Chart",
+          "source": "Kotak Neo",
+          "time": "Fri, 27 Nov 2026",
+          "sentiment": "NEUTRAL"
         }
       ]
     },
@@ -360,25 +360,25 @@
       "strategy": "Long Call / Bull Call Spread",
       "volRatio": 2.6,
       "rsi": 68.6,
-      "ema20": 1872.2,
+      "ema20": 1873.51,
       "reasons": [
-        "Trading above EMA (\u20b91872.2) with positive bias",
+        "Trading above EMA (\u20b91873.5) with positive bias",
         "Volume 2.6x vs recent average",
         "RSI at 69 supporting bullish momentum"
       ],
       "news": [
         {
           "ticker": "SUNPHARMA",
-          "headline": "SUNPHARMA Forecast \u2014 Price Target \u2014 Prediction for 2027",
-          "source": "TradingView",
-          "time": "Thu, 25 Jun 2026",
+          "headline": "Sun Pharmaceutical Industries (NSEI:SUNPHARMA) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "time": "Mon, 23 Nov 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "SUNPHARMA",
-          "headline": "Sun Pharmaceutical Industries (NSEI:SUNPHARMA) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "time": "Mon, 23 Nov 2026",
+          "headline": "SUNPHARMA Forecast \u2014 Price Target \u2014 Prediction for 2027",
+          "source": "TradingView",
+          "time": "Thu, 25 Jun 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -396,11 +396,11 @@
       "stopLoss": "\u20b9317.7",
       "optionIdea": "335 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 3.22,
+      "volRatio": 3.23,
       "rsi": 61.0,
-      "ema20": 320.9,
+      "ema20": 321.97,
       "reasons": [
-        "Trading above EMA (\u20b9320.9) with positive bias",
+        "Trading above EMA (\u20b9322.0) with positive bias",
         "Volume 3.2x vs recent average",
         "RSI at 61 supporting bullish momentum"
       ],
@@ -414,9 +414,9 @@
         },
         {
           "ticker": "NTPC",
-          "headline": "NTPC Ltd. Share Price Today - NTPC Ltd. Stock Price Live NSE/BSE",
-          "source": "CNBC TV18",
-          "time": "Fri, 27 Nov 2026",
+          "headline": "NTPC Forecast \u2014 Price Target \u2014 Prediction for 2027",
+          "source": "TradingView",
+          "time": "Thu, 25 Jun 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -434,21 +434,21 @@
       "stopLoss": "\u20b9266.7",
       "optionIdea": "280 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 2.9,
+      "volRatio": 2.94,
       "rsi": 68.7,
-      "ema20": 264.82,
+      "ema20": 265.34,
       "reasons": [
-        "Trading above EMA (\u20b9264.8) with positive bias",
+        "Trading above EMA (\u20b9265.3) with positive bias",
         "Volume 2.9x vs recent average",
         "RSI at 69 supporting bullish momentum"
       ],
       "news": [
         {
           "ticker": "POWERGRID",
-          "headline": "Power Grid Corp Share Price - Live NSE: POWERGRID Stock Price & Chart",
+          "headline": "Power Grid Corp shares decline 3.5% as board approves \u20b945,000 crore fundraising plan; stock gained 3% in a month",
           "source": "Upstox",
-          "time": "Fri, 27 Nov 2026",
-          "sentiment": "NEUTRAL"
+          "time": "Tue, 01 Dec 2026",
+          "sentiment": "POSITIVE"
         },
         {
           "ticker": "POWERGRID",
@@ -474,7 +474,7 @@
       "strategy": "Long Put / Bear Put Spread",
       "volRatio": 0.73,
       "rsi": 27.7,
-      "ema20": 172.58,
+      "ema20": 173.81,
       "reasons": [
         "NR7 narrow range squeeze \u2014 breakout watch",
         "Tight range compression before potential expansion",
@@ -483,17 +483,17 @@
       "news": [
         {
           "ticker": "TATASTEEL",
-          "headline": "\u2018APL Apollo deal is earnings dilutive\u2019: HSBC downgrades Tata Steel to \u2018Hold\u2019, slashes target price by 29%",
-          "source": "Moneycontrol.com",
-          "time": "Mon, 30 Nov 2026",
-          "sentiment": "NEGATIVE"
+          "headline": "Tata Steel Cancels \u20b916,300 Crore Colors Sale and \u20b911,700 Crore Tubes Transfer Deal with APL Apollo",
+          "source": "Kotak Neo",
+          "time": "Tue, 01 Dec 2026",
+          "sentiment": "NEUTRAL"
         },
         {
           "ticker": "TATASTEEL",
-          "headline": "Crystal Crop Protection Share Price Today Live NSE/BSE Graph & Chart",
-          "source": "Kotak Neo",
-          "time": "Fri, 27 Nov 2026",
-          "sentiment": "NEUTRAL"
+          "headline": "\u2018APL Apollo deal is earnings dilutive\u2019: HSBC downgrades Tata Steel to \u2018Hold\u2019, slashes target price...",
+          "source": "Moneycontrol.com",
+          "time": "Mon, 30 Nov 2026",
+          "sentiment": "NEGATIVE"
         }
       ]
     },
@@ -510,27 +510,27 @@
       "stopLoss": "\u20b95089.1",
       "optionIdea": "5250 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 3.9,
+      "volRatio": 3.91,
       "rsi": 64.0,
-      "ema20": 4912.13,
+      "ema20": 4914.58,
       "reasons": [
-        "Trading above EMA (\u20b94912.1) with positive bias",
+        "Trading above EMA (\u20b94914.6) with positive bias",
         "Volume 3.9x vs recent average",
         "RSI at 64 supporting bullish momentum"
       ],
       "news": [
         {
           "ticker": "HAL",
-          "headline": "HAL Share Price",
-          "source": "Upstox",
-          "time": "Fri, 27 Nov 2026",
+          "headline": "Hindustan Aeronautics share price rises 3% on heavy volume; here's why",
+          "source": "Business Standard",
+          "time": "Tue, 06 Oct 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "HAL",
-          "headline": "Hindustan Aeronautics share price rises 3% on heavy volume; here's why",
-          "source": "Business Standard",
-          "time": "Tue, 06 Oct 2026",
+          "headline": "Hindustan Aeronautics Limited (HAL) Share Price Forecast: 7-Year Backlog, Tejas Risk, Aug 7 Earnings",
+          "source": "TradingKey",
+          "time": "Tue, 21 Jul 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -550,26 +550,26 @@
       "strategy": "Long Put / Bear Put Spread",
       "volRatio": 3.06,
       "rsi": 36.6,
-      "ema20": 2664.83,
+      "ema20": 2670.73,
       "reasons": [
-        "Trading below EMA (\u20b92664.8) showing weakness",
+        "Trading below EMA (\u20b92670.7) showing weakness",
         "Volume 3.1x vs recent average",
         "RSI at 37 supporting bearish pressure"
       ],
       "news": [
         {
           "ticker": "ADANIENT",
-          "headline": "Adani Enterprises, Adani Power shares rise 2%: Here\u2019s why Adani Group stocks are in focus on Nov 26",
-          "source": "Upstox",
-          "time": "Thu, 26 Nov 2026",
-          "sentiment": "NEUTRAL"
+          "headline": "Adani Enterprises Share Price Jumps 6% as Nifty\u2019s 2026 Top Performer Gains",
+          "source": "Kotak Neo",
+          "time": "Wed, 09 Sep 2026",
+          "sentiment": "POSITIVE"
         },
         {
           "ticker": "ADANIENT",
-          "headline": "Mahanadi Coalfields Share Price Today Live NSE/BSE Graph & Chart",
-          "source": "Kotak Neo",
-          "time": "Fri, 27 Nov 2026",
-          "sentiment": "NEUTRAL"
+          "headline": "Should You Think About Buying Adani Enterprises Limited (NSE:ADANIENT) Now?",
+          "source": "Simply Wall St",
+          "time": "Thu, 27 Aug 2026",
+          "sentiment": "POSITIVE"
         }
       ]
     }
@@ -577,17 +577,24 @@
   "newsFeed": [
     {
       "ticker": "RELIANCE",
-      "headline": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com",
-      "source": "NSE",
-      "time": "Fri, 27 Nov 2026",
+      "headline": "Reliance Industries Share Price - Live NSE: RELIANCE Stock Price & Chart",
+      "source": "Upstox",
+      "time": "Mon, 30 Nov 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "RELIANCE",
-      "headline": "NIFTY50 jumps 12% in November, best monthly gain in six years; what makes this rally special?",
-      "source": "Upstox",
-      "time": "Mon, 30 Nov 2026",
+      "headline": "Weekly Review: Reliance Industries, HDFC Bank and TCS Record Significant Market Cap Gains Despite Market Decline",
+      "source": "Hindusthan Samachar English",
+      "time": "Sun, 29 Nov 2026",
       "sentiment": "POSITIVE"
+    },
+    {
+      "ticker": "HDFCBANK",
+      "headline": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "time": "Tue, 01 Dec 2026",
+      "sentiment": "NEUTRAL"
     },
     {
       "ticker": "HDFCBANK",
@@ -597,66 +604,59 @@
       "sentiment": "NEUTRAL"
     },
     {
-      "ticker": "HDFCBANK",
-      "headline": "Mahanadi Coalfields Share Price Today Live NSE/BSE Graph & Chart",
-      "source": "Kotak Neo",
-      "time": "Fri, 27 Nov 2026",
-      "sentiment": "NEUTRAL"
-    },
-    {
       "ticker": "ICICIBANK",
-      "headline": "ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history",
-      "source": "Yahoo Finance Singapore",
+      "headline": "ICICI Bank Share Price Today, ICICI Bank Stock Price Live NSE/BSE Updates",
+      "source": "The Economic Times",
       "time": "Sun, 29 Nov 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "ICICIBANK",
-      "headline": "ICICI Bank Share Price Today Live NSE/BSE Graph & Chart",
-      "source": "Kotak Neo",
-      "time": "Sat, 17 Jan 2026",
+      "headline": "ICICI Bank Share Price - Live NSE: ICICIBANK Stock Price & Chart",
+      "source": "Upstox",
+      "time": "Tue, 01 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "INFY",
-      "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
-      "source": "Yahoo Finance UK",
-      "time": "Fri, 27 Nov 2026",
+      "headline": "Infosys Share Price - Live NSE: INFY Stock Price & Chart",
+      "source": "Upstox",
+      "time": "Mon, 30 Nov 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "INFY",
-      "headline": "INFY Option Chain: Live NSE Option Chain Data, OI & Price",
-      "source": "Kotak Neo",
-      "time": "Fri, 27 Nov 2026",
+      "headline": "INFY Forecast \u2014 Price Target \u2014 Prediction for 2027",
+      "source": "TradingView",
+      "time": "Thu, 25 Jun 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "TCS",
-      "headline": "Tata Consultancy Services Limited (TCS.NS) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "time": "Thu, 26 Nov 2026",
-      "sentiment": "NEUTRAL"
+      "headline": "TCS share price surges 28% in October, hits over 7-month high; here's why",
+      "source": "Business Standard",
+      "time": "Fri, 23 Oct 2026",
+      "sentiment": "POSITIVE"
     },
     {
       "ticker": "TCS",
-      "headline": "Tata Consultancy Services (NSEI:TCS) Stock Forecast & Analyst Predictions",
-      "source": "Simply Wall St",
-      "time": "Fri, 27 Nov 2026",
+      "headline": "Tata Consultancy Services Shares Climb 4% As Q1 Earnings Exceed Estimates",
+      "source": "HDFC Sky",
+      "time": "Fri, 10 Jul 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "SBIN",
-      "headline": "Bank Shares Rebound Up to 3% as Bank Nifty Reclaims 64,000; 3 Factors Behind Monday\u2019s Rally",
-      "source": "Kotak Neo",
-      "time": "Mon, 30 Nov 2026",
+      "headline": "SBI Funds Mgt Share Price, SBI Funds Mgt Stock Price, SBI Funds Management Ltd. Stock Price, Share Price, Live BSE/NSE, SBI Funds Management Ltd. Bids Offers. Buy/Sell SBI Funds Management Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News",
+      "source": "Moneycontrol.com",
+      "time": "Tue, 01 Dec 2026",
       "sentiment": "POSITIVE"
     },
     {
       "ticker": "SBIN",
-      "headline": "December 2026 bank holidays: Banks to stay closed on these dates this month",
-      "source": "Business Standard",
-      "time": "Mon, 30 Nov 2026",
+      "headline": "SBIN Outlook for the Week (November 30, 2026 \u2013 December 04, 2026)",
+      "source": "Equitypandit",
+      "time": "Fri, 27 Nov 2026",
       "sentiment": "NEUTRAL"
     }
   ]

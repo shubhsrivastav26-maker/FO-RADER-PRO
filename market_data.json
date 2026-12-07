@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "07 Dec 2026, 06:06 PM IST",
+  "lastUpdated": "07 Dec 2026, 08:28 PM IST",
   "totalScanned": 39,
   "stocks": [
     {
@@ -23,7 +23,22 @@
         "Volume 1.3x vs recent average",
         "RSI at 62 supporting bullish momentum"
       ],
-      "news": []
+      "news": [
+        {
+          "ticker": "INFY",
+          "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
+          "source": "Yahoo Finance UK",
+          "time": "Fri, 04 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "INFY",
+          "headline": "Infosys Shares Hit 6-Year Low Intraday; Close At \u20b91,015.40",
+          "source": "Kotak Neo",
+          "time": "Tue, 29 Sep 2026",
+          "sentiment": "NEGATIVE"
+        }
+      ]
     },
     {
       "ticker": "TCS",
@@ -49,17 +64,17 @@
       "news": [
         {
           "ticker": "TCS",
+          "headline": "TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks",
+          "source": "Kotak Neo",
+          "time": "Mon, 07 Dec 2026",
+          "sentiment": "POSITIVE"
+        },
+        {
+          "ticker": "TCS",
           "headline": "Tata Consultancy Services Ltd (TCS) Share Price Today, Live Chart and News",
           "source": "TechGraph",
           "time": "Mon, 07 Sep 2026",
           "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "TCS",
-          "headline": "TCS shares gain 3% ahead of Q2 results: What could turn around the stock after a 34% fall in 2026?",
-          "source": "Upstox",
-          "time": "Wed, 07 Oct 2026",
-          "sentiment": "POSITIVE"
         }
       ]
     },
@@ -428,17 +443,17 @@
       "news": [
         {
           "ticker": "INDUSINDBK",
-          "headline": "IndusInd Bank Share Price - Live NSE: INDUSINDBK Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Fri, 04 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "INDUSINDBK",
           "headline": "IndusInd Bank Share Price Falls Over 6% Despite Q1 FY27 Results; Kotak Neo Research Downgrades Stock",
           "source": "Kotak Neo",
           "time": "Thu, 23 Jul 2026",
           "sentiment": "NEGATIVE"
+        },
+        {
+          "ticker": "INDUSINDBK",
+          "headline": "Indian Bank Stocks Show Widest Exchange Price Gap in Decades",
+          "source": "Bloomberg",
+          "time": "Fri, 28 Aug 2026",
+          "sentiment": "NEUTRAL"
         }
       ]
     },
@@ -465,16 +480,16 @@
       "news": [
         {
           "ticker": "RELIANCE",
-          "headline": "Reliance Industries Share Price - Live NSE: RELIANCE Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Fri, 04 Dec 2026",
+          "headline": "Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited",
+          "source": "Facebook",
+          "time": "Tue, 27 Oct 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "RELIANCE",
-          "headline": "Reliance Industries Shares Down 15% in 2026: What to Do Now?",
-          "source": "Univest",
-          "time": "Mon, 07 Dec 2026",
+          "headline": "Reliance Infra Share Price Today, Reliance Infra Stock Price Live NSE/BSE Updates",
+          "source": "The Economic Times",
+          "time": "Thu, 03 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -536,22 +551,37 @@
         "Trading above EMA (\u20b91391.2) with positive bias",
         "RSI at 67 supporting bullish momentum"
       ],
-      "news": []
+      "news": [
+        {
+          "ticker": "AXISBANK",
+          "headline": "Axis Bank Share Price - Live NSE: AXISBANK Stock Price & Chart",
+          "source": "Upstox",
+          "time": "Sun, 06 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "AXISBANK",
+          "headline": "Axis Bank Share Price Declines Nearly 1%; Kotak Neo Sees 15% Upside After Analyst Day",
+          "source": "Kotak Neo",
+          "time": "Wed, 02 Dec 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
     }
   ],
   "newsFeed": [
     {
       "ticker": "RELIANCE",
-      "headline": "Reliance Industries Share Price - Live NSE: RELIANCE Stock Price & Chart",
-      "source": "Upstox",
-      "time": "Fri, 04 Dec 2026",
+      "headline": "Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited",
+      "source": "Facebook",
+      "time": "Tue, 27 Oct 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "RELIANCE",
-      "headline": "Reliance Industries Shares Down 15% in 2026: What to Do Now?",
-      "source": "Univest",
-      "time": "Mon, 07 Dec 2026",
+      "headline": "Reliance Infra Share Price Today, Reliance Infra Stock Price Live NSE/BSE Updates",
+      "source": "The Economic Times",
+      "time": "Thu, 03 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
@@ -569,18 +599,32 @@
       "sentiment": "NEUTRAL"
     },
     {
+      "ticker": "INFY",
+      "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "time": "Fri, 04 Dec 2026",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "ticker": "INFY",
+      "headline": "Infosys Shares Hit 6-Year Low Intraday; Close At \u20b91,015.40",
+      "source": "Kotak Neo",
+      "time": "Tue, 29 Sep 2026",
+      "sentiment": "NEGATIVE"
+    },
+    {
+      "ticker": "TCS",
+      "headline": "TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks",
+      "source": "Kotak Neo",
+      "time": "Mon, 07 Dec 2026",
+      "sentiment": "POSITIVE"
+    },
+    {
       "ticker": "TCS",
       "headline": "Tata Consultancy Services Ltd (TCS) Share Price Today, Live Chart and News",
       "source": "TechGraph",
       "time": "Mon, 07 Sep 2026",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "ticker": "TCS",
-      "headline": "TCS shares gain 3% ahead of Q2 results: What could turn around the stock after a 34% fall in 2026?",
-      "source": "Upstox",
-      "time": "Wed, 07 Oct 2026",
-      "sentiment": "POSITIVE"
     },
     {
       "ticker": "SBIN",
@@ -608,20 +652,6 @@
       "headline": "L&T Tech Share Price Today, L&T Tech Stock Price Live NSE/BSE Updates",
       "source": "The Economic Times",
       "time": "Thu, 03 Dec 2026",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "ticker": "M&M",
-      "headline": "M&M Share Price, M&M Stock Price, Mahindra and Mahindra Ltd. Stock Price, Share Price, Live BSE/NSE, Mahindra and Mahindra Ltd. Bids Offers. Buy/Sell Mahindra and Mahindra Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
-      "source": "Moneycontrol.com",
-      "time": "Mon, 07 Dec 2026",
-      "sentiment": "POSITIVE"
-    },
-    {
-      "ticker": "M&M",
-      "headline": "Mahindra & Mahindra Share Price - Live NSE: M&M Stock Price & Chart",
-      "source": "Upstox",
-      "time": "Fri, 04 Dec 2026",
       "sentiment": "NEUTRAL"
     }
   ]

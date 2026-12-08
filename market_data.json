@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "08 Dec 2026, 07:24 PM IST",
+  "lastUpdated": "08 Dec 2026, 08:51 PM IST",
   "totalScanned": 39,
   "stocks": [
     {
@@ -26,17 +26,17 @@
       "news": [
         {
           "ticker": "RELIANCE",
-          "headline": "Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail...",
-          "source": "Moneycontrol.com",
+          "headline": "Reliance Industries shares remain volatile despite stock market rally | Down 15% in 2026 | What should investors do?",
+          "source": "Livemint",
           "time": "Mon, 07 Dec 2026",
           "sentiment": "POSITIVE"
         },
         {
           "ticker": "RELIANCE",
-          "headline": "Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited",
-          "source": "Facebook",
-          "time": "Tue, 27 Oct 2026",
-          "sentiment": "NEUTRAL"
+          "headline": "Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail...",
+          "source": "Moneycontrol.com",
+          "time": "Mon, 07 Dec 2026",
+          "sentiment": "POSITIVE"
         }
       ]
     },
@@ -71,9 +71,9 @@
         },
         {
           "ticker": "INFY",
-          "headline": "Infosys Limited (INFY.NS) Stock Price, News, Quote & History",
-          "source": "Yahoo! Finance Canada",
-          "time": "Tue, 08 Dec 2026",
+          "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
+          "source": "Yahoo Finance UK",
+          "time": "Fri, 04 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -213,22 +213,7 @@
         "Tight range compression before potential expansion",
         "RSI at 49 supporting bearish pressure"
       ],
-      "news": [
-        {
-          "ticker": "COALINDIA",
-          "headline": "Coal India Stock Splits: Check Stock Splits History, Ratio, Face Value & Split Date",
-          "source": "Kotak Neo",
-          "time": "Fri, 04 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "COALINDIA",
-          "headline": "Bharat Coking Coal Ltd. Share Price Today - Bharat Coking Coal Ltd. Stock Price Live NSE/BSE",
-          "source": "CNBC TV18",
-          "time": "Fri, 04 Dec 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "ONGC",
@@ -299,10 +284,10 @@
         },
         {
           "ticker": "HDFCBANK",
-          "headline": "HDFC BANK FUTURES Price Chart \u2014 NSE:HDFCBANK1!",
-          "source": "TradingView",
+          "headline": "HDFC Bank Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
           "time": "Fri, 04 Dec 2026",
-          "sentiment": "NEUTRAL"
+          "sentiment": "POSITIVE"
         }
       ]
     },
@@ -330,17 +315,17 @@
       "news": [
         {
           "ticker": "HINDALCO",
-          "headline": "Hindalco Industries Share Price Target: Should You Buy, Sell or Hold This Aditya Birla Stock?",
-          "source": "Kotak Neo",
-          "time": "Thu, 16 Jul 2026",
-          "sentiment": "POSITIVE"
-        },
-        {
-          "ticker": "HINDALCO",
           "headline": "Hindalco shares fall 1% after Novelis announces $265-million sale of China units",
           "source": "Moneycontrol.com",
           "time": "Mon, 16 Nov 2026",
           "sentiment": "NEGATIVE"
+        },
+        {
+          "ticker": "HINDALCO",
+          "headline": "Hindalco Industries (NSEI:HINDALCO) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "time": "Sun, 22 Nov 2026",
+          "sentiment": "NEUTRAL"
         }
       ]
     },
@@ -449,9 +434,9 @@
         },
         {
           "ticker": "ADANIENT",
-          "headline": "Adani Enterprises NCD Issue to Open on 9 December, Offers Up to 9.25% Effective Yield Across Six Options",
+          "headline": "Adani Enterprises\u2019 AdaniConneX Incorporates Global IFSC Subsidiary for Treasury and Finance Operations",
           "source": "Kotak Neo",
-          "time": "Fri, 04 Dec 2026",
+          "time": "Tue, 08 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -479,16 +464,16 @@
       "news": [
         {
           "ticker": "TITAN",
-          "headline": "Titan Company Share Price",
-          "source": "Upstox",
-          "time": "Mon, 07 Dec 2026",
+          "headline": "Titan (NSEI:TITAN) - Stock Analysis",
+          "source": "Simply Wall St",
+          "time": "Sun, 06 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "TITAN",
-          "headline": "Titan (NSEI:TITAN) - Stock Analysis",
-          "source": "Simply Wall St",
-          "time": "Sun, 06 Dec 2026",
+          "headline": "Titan Company Ltd (TITAN) Share Price Today, Live Chart and News",
+          "source": "TechGraph",
+          "time": "Thu, 24 Sep 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -571,17 +556,17 @@
   "newsFeed": [
     {
       "ticker": "RELIANCE",
-      "headline": "Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail...",
-      "source": "Moneycontrol.com",
+      "headline": "Reliance Industries shares remain volatile despite stock market rally | Down 15% in 2026 | What should investors do?",
+      "source": "Livemint",
       "time": "Mon, 07 Dec 2026",
       "sentiment": "POSITIVE"
     },
     {
       "ticker": "RELIANCE",
-      "headline": "Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited",
-      "source": "Facebook",
-      "time": "Tue, 27 Oct 2026",
-      "sentiment": "NEUTRAL"
+      "headline": "Reliance Industries stock rating: Goldman eyes 32% rally as O2C, Jio earnings growth offset retail...",
+      "source": "Moneycontrol.com",
+      "time": "Mon, 07 Dec 2026",
+      "sentiment": "POSITIVE"
     },
     {
       "ticker": "HDFCBANK",
@@ -592,10 +577,10 @@
     },
     {
       "ticker": "HDFCBANK",
-      "headline": "HDFC BANK FUTURES Price Chart \u2014 NSE:HDFCBANK1!",
-      "source": "TradingView",
+      "headline": "HDFC Bank Share Price, Stock Price Today - NSE/BSE Live",
+      "source": "NDTV Profit",
       "time": "Fri, 04 Dec 2026",
-      "sentiment": "NEUTRAL"
+      "sentiment": "POSITIVE"
     },
     {
       "ticker": "ICICIBANK",
@@ -620,9 +605,9 @@
     },
     {
       "ticker": "INFY",
-      "headline": "Infosys Limited (INFY.NS) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "time": "Tue, 08 Dec 2026",
+      "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "time": "Fri, 04 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {

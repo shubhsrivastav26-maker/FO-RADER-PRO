@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "16 Dec 2026, 04:04 AM IST",
+  "lastUpdated": "16 Dec 2026, 05:40 AM IST",
   "totalScanned": 39,
   "stocks": [
     {
@@ -27,16 +27,16 @@
         {
           "ticker": "TCS",
           "headline": "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history",
-          "source": "Yahoo Finance Singapore",
-          "time": "Mon, 14 Dec 2026",
+          "source": "Yahoo Finance UK",
+          "time": "Tue, 15 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "TCS",
-          "headline": "TCS Share Price Rises Over 3% to \u20b92,461 Today After Jumping Nearly 5% as Indian IT Stocks Rally",
-          "source": "Kotak Neo",
-          "time": "Mon, 23 Nov 2026",
-          "sentiment": "POSITIVE"
+          "headline": "Bench Mark Infotech Services Ltd (BMISL) Share Price",
+          "source": "Business Today",
+          "time": "Tue, 15 Dec 2026",
+          "sentiment": "NEUTRAL"
         }
       ]
     },
@@ -405,17 +405,17 @@
       "news": [
         {
           "ticker": "NTPC",
-          "headline": "NTPC Share Price Today, NTPC Stock Price Live NSE/BSE Updates",
-          "source": "The Economic Times",
-          "time": "Sun, 13 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "NTPC",
           "headline": "NTPC Limited (NTPC.NS) Stock Price, News, Quote & History",
           "source": "Yahoo! Finance Canada",
           "time": "Mon, 14 Dec 2026",
           "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "NTPC",
+          "headline": "NTPC Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
+          "time": "Thu, 03 Dec 2026",
+          "sentiment": "POSITIVE"
         }
       ]
     },
@@ -513,22 +513,7 @@
         "Trading above EMA (\u20b9512.8) with positive bias",
         "RSI at 62 supporting bullish momentum"
       ],
-      "news": [
-        {
-          "ticker": "KOTAKBANK",
-          "headline": "Mother Agri Food Share Price Today Live NSE/BSE Graph & Chart",
-          "source": "Kotak Neo",
-          "time": "Tue, 15 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "KOTAKBANK",
-          "headline": "Kotak Mahindra Bank Ltd. Share Price Today - Kotak Mahindra Bank Ltd. Stock Price Live NSE/BSE",
-          "source": "CNBC TV18",
-          "time": "Fri, 11 Dec 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "BAJFINANCE",
@@ -614,16 +599,16 @@
     {
       "ticker": "TCS",
       "headline": "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history",
-      "source": "Yahoo Finance Singapore",
-      "time": "Mon, 14 Dec 2026",
+      "source": "Yahoo Finance UK",
+      "time": "Tue, 15 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "TCS",
-      "headline": "TCS Share Price Rises Over 3% to \u20b92,461 Today After Jumping Nearly 5% as Indian IT Stocks Rally",
-      "source": "Kotak Neo",
-      "time": "Mon, 23 Nov 2026",
-      "sentiment": "POSITIVE"
+      "headline": "Bench Mark Infotech Services Ltd (BMISL) Share Price",
+      "source": "Business Today",
+      "time": "Tue, 15 Dec 2026",
+      "sentiment": "NEUTRAL"
     },
     {
       "ticker": "BHARTIARTL",

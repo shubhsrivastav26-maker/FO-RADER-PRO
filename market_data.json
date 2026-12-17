@@ -1,79 +1,41 @@
 {
-  "lastUpdated": "16 Dec 2026, 08:45 PM IST",
+  "lastUpdated": "17 Dec 2026, 02:42 PM IST",
   "totalScanned": 39,
   "stocks": [
     {
-      "ticker": "SBIN",
-      "name": "State Bank of India",
+      "ticker": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
       "sector": "Banking",
-      "price": 1074.0,
-      "changePct": -4.06,
-      "direction": "BEARISH",
-      "confidence": 88,
-      "setup": "Volume Surge",
-      "trigger": "Below \u20b91073.0",
-      "stopLoss": "\u20b91121.6",
-      "optionIdea": "1080 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 2.26,
-      "rsi": 35.2,
-      "ema20": 1120.93,
-      "reasons": [
-        "Trading below EMA (\u20b91120.9) showing weakness",
-        "Volume 2.3x vs recent average",
-        "RSI at 35 supporting bearish pressure"
-      ],
-      "news": [
-        {
-          "ticker": "SBIN",
-          "headline": "State Bank of India (SBIN.NS) stock price, news, quote and history",
-          "source": "Yahoo Finance Singapore",
-          "time": "Sun, 13 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "SBIN",
-          "headline": "SBI Share Price - Live NSE: SBIN Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Tue, 15 Dec 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
-    },
-    {
-      "ticker": "LT",
-      "name": "Larsen & Toubro",
-      "sector": "Infrastructure",
-      "price": 4290.0,
-      "changePct": 0.68,
+      "price": 519.35,
+      "changePct": 0.45,
       "direction": "BULLISH",
-      "confidence": 88,
-      "setup": "Volume Surge",
-      "trigger": "Above \u20b94357.9",
-      "stopLoss": "\u20b94265.0",
-      "optionIdea": "4300 CE",
+      "confidence": 86,
+      "setup": "NR7 Squeeze",
+      "trigger": "Above \u20b9522.5",
+      "stopLoss": "\u20b9514.8",
+      "optionIdea": "520 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 2.33,
-      "rsi": 65.3,
-      "ema20": 4168.93,
+      "volRatio": 0.63,
+      "rsi": 62.7,
+      "ema20": 514.43,
       "reasons": [
-        "Trading above EMA (\u20b94168.9) with positive bias",
-        "Volume 2.3x vs recent average",
-        "RSI at 65 supporting bullish momentum"
+        "Trading above EMA (\u20b9514.4) with positive bias",
+        "Tight range compression before potential expansion",
+        "RSI at 63 supporting bullish momentum"
       ],
       "news": [
         {
-          "ticker": "LT",
-          "headline": "L&T Share Price Rises After Hyderabad Metro Rail Exit Removes \u20b913,500 Crore Project Debt Exposure",
+          "ticker": "KOTAKBANK",
+          "headline": "Social Worth Technologies Share Price Today Live NSE/BSE Graph & Chart",
           "source": "Kotak Neo",
-          "time": "Wed, 16 Dec 2026",
+          "time": "Thu, 17 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
-          "ticker": "LT",
-          "headline": "LTTS Share Price Today - L&T Technology Services on NSE/BSE",
-          "source": "scanx.trade",
-          "time": "Tue, 15 Dec 2026",
+          "ticker": "KOTAKBANK",
+          "headline": "SBI vs Kotak Mahindra Bank Share: Returns, P/E, ROE and Q2 FY27",
+          "source": "Univest",
+          "time": "Wed, 16 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -82,188 +44,332 @@
       "ticker": "SUNPHARMA",
       "name": "Sun Pharma",
       "sector": "Pharma",
-      "price": 2084.3,
-      "changePct": 2.04,
+      "price": 2089.3,
+      "changePct": 0.24,
       "direction": "BULLISH",
-      "confidence": 88,
-      "setup": "Volume Surge",
-      "trigger": "Above \u20b92084.3",
-      "stopLoss": "\u20b92021.3",
-      "optionIdea": "2100 CE",
-      "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 2.11,
-      "rsi": 69.0,
-      "ema20": 1939.59,
-      "reasons": [
-        "Trading above EMA (\u20b91939.6) with positive bias",
-        "Volume 2.1x vs recent average",
-        "RSI at 69 supporting bullish momentum"
-      ],
-      "news": [
-        {
-          "ticker": "SUNPHARMA",
-          "headline": "Sun Pharma market cap nears \u20b95 trillion; stock hits new high, gains 2%",
-          "source": "Business Standard",
-          "time": "Wed, 16 Dec 2026",
-          "sentiment": "POSITIVE"
-        },
-        {
-          "ticker": "SUNPHARMA",
-          "headline": "SUNPHARMA Share Price Today - Sun Pharmaceutical on NSE/BSE",
-          "source": "scanx.trade",
-          "time": "Sun, 13 Dec 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
-    },
-    {
-      "ticker": "TRENT",
-      "name": "Trent",
-      "sector": "Retail",
-      "price": 3155.3,
-      "changePct": -1.53,
-      "direction": "BEARISH",
-      "confidence": 88,
-      "setup": "Volume Surge",
-      "trigger": "Below \u20b93104.5",
-      "stopLoss": "\u20b93188.3",
-      "optionIdea": "3150 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.53,
-      "rsi": 40.5,
-      "ema20": 3253.85,
-      "reasons": [
-        "Trading below EMA (\u20b93253.9) showing weakness",
-        "Volume 1.5x vs recent average",
-        "RSI at 40 supporting bearish pressure"
-      ],
-      "news": [
-        {
-          "ticker": "TRENT",
-          "headline": "Trent Share Price",
-          "source": "Upstox",
-          "time": "Tue, 15 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "TRENT",
-          "headline": "Trent Share Price Surges Over 4% to Hit a Fresh 52-Week High; What Is Driving the Tata Group Stock?",
-          "source": "Kotak Neo",
-          "time": "Wed, 02 Dec 2026",
-          "sentiment": "POSITIVE"
-        }
-      ]
-    },
-    {
-      "ticker": "INDUSINDBK",
-      "name": "IndusInd Bank",
-      "sector": "Banking",
-      "price": 981.85,
-      "changePct": 1.88,
-      "direction": "BULLISH",
-      "confidence": 88,
-      "setup": "Volume Surge",
-      "trigger": "Above \u20b9985.5",
-      "stopLoss": "\u20b9961.6",
-      "optionIdea": "980 CE",
-      "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 1.24,
-      "rsi": 54.1,
-      "ema20": 954.47,
-      "reasons": [
-        "Trading above EMA (\u20b9954.5) with positive bias",
-        "Volume 1.2x vs recent average",
-        "RSI at 54 supporting bullish momentum"
-      ],
-      "news": [
-        {
-          "ticker": "INDUSINDBK",
-          "headline": "IndusInd Bank Share Price Falls Over 6% Despite Q1 FY27 Results; Kotak Neo Research Downgrades Stock",
-          "source": "Kotak Neo",
-          "time": "Thu, 23 Jul 2026",
-          "sentiment": "NEGATIVE"
-        },
-        {
-          "ticker": "INDUSINDBK",
-          "headline": "IndusInd Bank shares jump 8% on volume surge, near 52-week high",
-          "source": "Business Standard",
-          "time": "Fri, 20 Nov 2026",
-          "sentiment": "POSITIVE"
-        }
-      ]
-    },
-    {
-      "ticker": "BHARTIARTL",
-      "name": "Bharti Airtel",
-      "sector": "Telecom",
-      "price": 2020.8,
-      "changePct": -0.02,
-      "direction": "BEARISH",
       "confidence": 86,
       "setup": "NR7 Squeeze",
-      "trigger": "Below \u20b92002.5",
-      "stopLoss": "\u20b92022.1",
-      "optionIdea": "2000 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.57,
-      "rsi": 37.1,
-      "ema20": 2062.75,
+      "trigger": "Above \u20b92095.2",
+      "stopLoss": "\u20b92070.6",
+      "optionIdea": "2100 CE",
+      "strategy": "Long Call / Bull Call Spread",
+      "volRatio": 1.01,
+      "rsi": 71.9,
+      "ema20": 1954.12,
       "reasons": [
-        "Trading below EMA (\u20b92062.7) showing weakness",
+        "Trading above EMA (\u20b91954.1) with positive bias",
         "Tight range compression before potential expansion",
-        "RSI at 37 supporting bearish pressure"
+        "RSI at 72 supporting bullish momentum"
       ],
       "news": [
         {
-          "ticker": "BHARTIARTL",
-          "headline": "Bharti Airtel share price up 3%; rallies 12% in October, outperforms market",
+          "ticker": "SUNPHARMA",
+          "headline": "Sun Pharma shares rally 5% in 3 days, near record high; here's why",
           "source": "Business Standard",
-          "time": "Tue, 27 Oct 2026",
+          "time": "Tue, 15 Dec 2026",
+          "sentiment": "POSITIVE"
+        },
+        {
+          "ticker": "SUNPHARMA",
+          "headline": "Sun Pharma Advanced Research Company Ltd. Share Price Live Today",
+          "source": "CNBC TV18",
+          "time": "Wed, 16 Dec 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
+    },
+    {
+      "ticker": "ADANIENT",
+      "name": "Adani Enterprises",
+      "sector": "Conglomerate",
+      "price": 2403.1,
+      "changePct": -0.86,
+      "direction": "BEARISH",
+      "confidence": 78,
+      "setup": "NR7 Squeeze",
+      "trigger": "Below \u20b92388.1",
+      "stopLoss": "\u20b92429.6",
+      "optionIdea": "2400 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 0.67,
+      "rsi": 4.9,
+      "ema20": 2555.32,
+      "reasons": [
+        "Trading below EMA (\u20b92555.3) showing weakness",
+        "Tight range compression before potential expansion"
+      ],
+      "news": [
+        {
+          "ticker": "ADANIENT",
+          "headline": "Adani Enterprises NCD Issue Closes at \u20b91,787 Crore With 3.66 Times Subscription as HNIs Lead Demand in Fourth Offering",
+          "source": "Kotak Neo",
+          "time": "Sat, 12 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
-          "ticker": "BHARTIARTL",
-          "headline": "Airtel Q2 Results: Shares Trading Higher After Net Income Before Exceptional Items Jumps 32.7% As Customer Base And ARPU Increase In FY27",
+          "ticker": "ADANIENT",
+          "headline": "Augmont Enterprises Ltd (AUGMONT) Share Price",
+          "source": "Business Today",
+          "time": "Wed, 16 Dec 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
+    },
+    {
+      "ticker": "HCLTECH",
+      "name": "HCL Technologies",
+      "sector": "IT",
+      "price": 1443.3,
+      "changePct": -1.28,
+      "direction": "BEARISH",
+      "confidence": 78,
+      "setup": "NR7 Squeeze",
+      "trigger": "Below \u20b91432.6",
+      "stopLoss": "\u20b91463.4",
+      "optionIdea": "1440 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 0.52,
+      "rsi": 52.0,
+      "ema20": 1464.09,
+      "reasons": [
+        "Trading below EMA (\u20b91464.1) showing weakness",
+        "Tight range compression before potential expansion"
+      ],
+      "news": [
+        {
+          "ticker": "HCLTECH",
+          "headline": "Xtranet Technologies Ltd (XTRANET) Share Price",
+          "source": "Business Today",
+          "time": "Wed, 16 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "HCLTECH",
+          "headline": "HCL Tech Q2 Results FY27: October 12 Date, Earnings Call At 7:30 PM, Dividend History And Share Price Trend",
           "source": "Kotak Neo",
+          "time": "Mon, 12 Oct 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
+    },
+    {
+      "ticker": "ICICIBANK",
+      "name": "ICICI Bank",
+      "sector": "Banking",
+      "price": 1655.5,
+      "changePct": 1.36,
+      "direction": "BULLISH",
+      "confidence": 76,
+      "setup": "Trend Setup",
+      "trigger": "Above \u20b91658.4",
+      "stopLoss": "\u20b91630.1",
+      "optionIdea": "1660 CE",
+      "strategy": "Long Call / Bull Call Spread",
+      "volRatio": 0.63,
+      "rsi": 61.1,
+      "ema20": 1646.18,
+      "reasons": [
+        "Trading above EMA (\u20b91646.2) with positive bias",
+        "RSI at 61 supporting bullish momentum"
+      ],
+      "news": [
+        {
+          "ticker": "ICICIBANK",
+          "headline": "ICICI Bank Corporate Actions: Latest Updates & Details",
+          "source": "Kotak Neo",
+          "time": "Thu, 17 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "ICICIBANK",
+          "headline": "ICICI Bank extends rally, soars 10% in 4 days; market cap nears \u20b911 trn",
+          "source": "Business Standard",
           "time": "Fri, 06 Nov 2026",
           "sentiment": "POSITIVE"
         }
       ]
     },
     {
-      "ticker": "BAJFINANCE",
-      "name": "Bajaj Finance",
-      "sector": "Finance",
-      "price": 1079.2,
-      "changePct": -1.42,
+      "ticker": "INFY",
+      "name": "Infosys",
+      "sector": "IT",
+      "price": 1101.1,
+      "changePct": -2.37,
       "direction": "BEARISH",
-      "confidence": 86,
-      "setup": "NR7 Squeeze",
-      "trigger": "Below \u20b91077.3",
-      "stopLoss": "\u20b91093.8",
-      "optionIdea": "1080 PE",
+      "confidence": 76,
+      "setup": "Trend Setup",
+      "trigger": "Below \u20b91093.4",
+      "stopLoss": "\u20b91117.5",
+      "optionIdea": "1100 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.63,
-      "rsi": 45.4,
-      "ema20": 1092.34,
+      "volRatio": 0.65,
+      "rsi": 42.1,
+      "ema20": 1165.07,
       "reasons": [
-        "Trading below EMA (\u20b91092.3) showing weakness",
-        "Tight range compression before potential expansion",
+        "Trading below EMA (\u20b91165.1) showing weakness",
+        "RSI at 42 supporting bearish pressure"
+      ],
+      "news": [
+        {
+          "ticker": "INFY",
+          "headline": "Infosys Share Price - Live NSE: INFY Stock Price & Chart",
+          "source": "Upstox",
+          "time": "Wed, 16 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "INFY",
+          "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
+          "source": "Yahoo Finance UK",
+          "time": "Wed, 16 Dec 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
+    },
+    {
+      "ticker": "TCS",
+      "name": "Tata Consultancy Services",
+      "sector": "IT",
+      "price": 2495.0,
+      "changePct": -2.62,
+      "direction": "BEARISH",
+      "confidence": 76,
+      "setup": "Trend Setup",
+      "trigger": "Below \u20b92490.6",
+      "stopLoss": "\u20b92560.0",
+      "optionIdea": "2500 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 0.79,
+      "rsi": 43.5,
+      "ema20": 2563.12,
+      "reasons": [
+        "Trading below EMA (\u20b92563.1) showing weakness",
+        "RSI at 44 supporting bearish pressure"
+      ],
+      "news": [
+        {
+          "ticker": "TCS",
+          "headline": "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history",
+          "source": "Yahoo Finance Singapore",
+          "time": "Tue, 15 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "TCS",
+          "headline": "TCS Share Price Rises Over 3% to \u20b92,461 Today After Jumping Nearly 5% as Indian IT Stocks Rally",
+          "source": "Kotak Neo",
+          "time": "Mon, 23 Nov 2026",
+          "sentiment": "POSITIVE"
+        }
+      ]
+    },
+    {
+      "ticker": "LT",
+      "name": "Larsen & Toubro",
+      "sector": "Infrastructure",
+      "price": 4290.0,
+      "changePct": 0.0,
+      "direction": "BULLISH",
+      "confidence": 76,
+      "setup": "Trend Setup",
+      "trigger": "Above \u20b94293.8",
+      "stopLoss": "\u20b94237.0",
+      "optionIdea": "4300 CE",
+      "strategy": "Long Call / Bull Call Spread",
+      "volRatio": 0.67,
+      "rsi": 68.4,
+      "ema20": 4182.17,
+      "reasons": [
+        "Trading above EMA (\u20b94182.2) with positive bias",
+        "RSI at 68 supporting bullish momentum"
+      ],
+      "news": [
+        {
+          "ticker": "LT",
+          "headline": "Larsen & Toubro Share Price - Live NSE: LT Stock Price & Chart",
+          "source": "Upstox",
+          "time": "Wed, 16 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "LT",
+          "headline": "LT Share Price Today - Larsen & Toubro on NSE/BSE",
+          "source": "scanx.trade",
+          "time": "Tue, 15 Dec 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
+    },
+    {
+      "ticker": "MARUTI",
+      "name": "Maruti Suzuki",
+      "sector": "Auto",
+      "price": 13478.0,
+      "changePct": -0.9,
+      "direction": "BEARISH",
+      "confidence": 76,
+      "setup": "Trend Setup",
+      "trigger": "Below \u20b913271.0",
+      "stopLoss": "\u20b913615.0",
+      "optionIdea": "13500 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 0.5,
+      "rsi": 39.0,
+      "ema20": 13516.05,
+      "reasons": [
+        "Trading below EMA (\u20b913516.0) showing weakness",
+        "RSI at 39 supporting bearish pressure"
+      ],
+      "news": [
+        {
+          "ticker": "MARUTI",
+          "headline": "Maruti Suzuki Share Price Ends Flat, Company Announces Price Hike of Upto \u20b930,000 in January 2027",
+          "source": "Kotak Neo",
+          "time": "Tue, 15 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "MARUTI",
+          "headline": "Maruti Suzuki down 3% from day's high after posting 2.8% rise in Nov sales",
+          "source": "Business Standard",
+          "time": "Tue, 01 Dec 2026",
+          "sentiment": "POSITIVE"
+        }
+      ]
+    },
+    {
+      "ticker": "TATASTEEL",
+      "name": "Tata Steel",
+      "sector": "Metals",
+      "price": 162.06,
+      "changePct": -0.12,
+      "direction": "BEARISH",
+      "confidence": 76,
+      "setup": "Trend Setup",
+      "trigger": "Below \u20b9160.7",
+      "stopLoss": "\u20b9163.4",
+      "optionIdea": "160 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 0.5,
+      "rsi": 45.1,
+      "ema20": 165.28,
+      "reasons": [
+        "Trading below EMA (\u20b9165.3) showing weakness",
         "RSI at 45 supporting bearish pressure"
       ],
       "news": [
         {
-          "ticker": "BAJFINANCE",
-          "headline": "Bajaj Finance Share Price, Stock Price Today - NSE/BSE Live",
-          "source": "NDTV Profit",
-          "time": "Sat, 12 Dec 2026",
-          "sentiment": "POSITIVE"
+          "ticker": "TATASTEEL",
+          "headline": "Tata Steel Share Price - Live NSE: TATASTEEL Stock Price & Chart",
+          "source": "Upstox",
+          "time": "Wed, 16 Dec 2026",
+          "sentiment": "NEUTRAL"
         },
         {
-          "ticker": "BAJFINANCE",
-          "headline": "Bajaj Finance Ltd. Share Price Today - Bajaj Finance Ltd. Stock Price Live NSE/BSE",
-          "source": "CNBC TV18",
-          "time": "Fri, 11 Dec 2026",
+          "ticker": "TATASTEEL",
+          "headline": "Tata Steel May Rework APL Apollo Deal After Investor Backlash Over Debt and Funding Structure",
+          "source": "Kotak Neo",
+          "time": "Thu, 26 Nov 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -272,22 +378,21 @@
       "ticker": "HINDALCO",
       "name": "Hindalco Industries",
       "sector": "Metals",
-      "price": 925.0,
-      "changePct": 0.11,
-      "direction": "BULLISH",
-      "confidence": 86,
-      "setup": "NR7 Squeeze",
-      "trigger": "Above \u20b9934.5",
-      "stopLoss": "\u20b9922.8",
-      "optionIdea": "920 CE",
-      "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 1.11,
-      "rsi": 53.9,
-      "ema20": 918.92,
+      "price": 916.3,
+      "changePct": -0.94,
+      "direction": "BEARISH",
+      "confidence": 76,
+      "setup": "Trend Setup",
+      "trigger": "Below \u20b9910.3",
+      "stopLoss": "\u20b9930.7",
+      "optionIdea": "920 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 1.03,
+      "rsi": 47.3,
+      "ema20": 919.17,
       "reasons": [
-        "Trading above EMA (\u20b9918.9) with positive bias",
-        "Tight range compression before potential expansion",
-        "RSI at 54 supporting bullish momentum"
+        "Trading below EMA (\u20b9919.2) showing weakness",
+        "RSI at 47 supporting bearish pressure"
       ],
       "news": [
         {
@@ -307,263 +412,150 @@
       ]
     },
     {
+      "ticker": "JSWSTEEL",
+      "name": "JSW Steel",
+      "sector": "Metals",
+      "price": 1308.2,
+      "changePct": -0.33,
+      "direction": "BEARISH",
+      "confidence": 76,
+      "setup": "Trend Setup",
+      "trigger": "Below \u20b91295.5",
+      "stopLoss": "\u20b91321.1",
+      "optionIdea": "1300 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 0.8,
+      "rsi": 46.2,
+      "ema20": 1320.94,
+      "reasons": [
+        "Trading below EMA (\u20b91320.9) showing weakness",
+        "RSI at 46 supporting bearish pressure"
+      ],
+      "news": [
+        {
+          "ticker": "JSWSTEEL",
+          "headline": "JSW Steel Share Price - Live NSE: JSWSTEEL Stock Price & Chart",
+          "source": "Upstox",
+          "time": "Wed, 16 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "JSWSTEEL",
+          "headline": "JSW Steel (NSEI:JSWSTEEL) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "time": "Sat, 12 Dec 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
+    },
+    {
+      "ticker": "BEL",
+      "name": "Bharat Electronics",
+      "sector": "Defence",
+      "price": 423.95,
+      "changePct": 0.18,
+      "direction": "BULLISH",
+      "confidence": 76,
+      "setup": "Trend Setup",
+      "trigger": "Above \u20b9426.2",
+      "stopLoss": "\u20b9420.0",
+      "optionIdea": "420 CE",
+      "strategy": "Long Call / Bull Call Spread",
+      "volRatio": 0.52,
+      "rsi": 61.1,
+      "ema20": 415.88,
+      "reasons": [
+        "Trading above EMA (\u20b9415.9) with positive bias",
+        "RSI at 61 supporting bullish momentum"
+      ],
+      "news": [
+        {
+          "ticker": "BEL",
+          "headline": "Bharat Electronics Ltd. Share Price Today - Bharat Electronics Ltd. Stock Price Live NSE/BSE",
+          "source": "CNBC TV18",
+          "time": "Fri, 11 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "BEL",
+          "headline": "Digilogic Systems Ltd Share Price Today,, Digilogic Systems Ltd Stock Price NSE, BSE",
+          "source": "Business Today",
+          "time": "Thu, 17 Dec 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
+    },
+    {
+      "ticker": "ASHOKLEY",
+      "name": "Ashok Leyland",
+      "sector": "Auto",
+      "price": 148.0,
+      "changePct": -0.9,
+      "direction": "BEARISH",
+      "confidence": 76,
+      "setup": "Trend Setup",
+      "trigger": "Below \u20b9146.5",
+      "stopLoss": "\u20b9149.2",
+      "optionIdea": "150 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 0.82,
+      "rsi": 43.8,
+      "ema20": 152.35,
+      "reasons": [
+        "Trading below EMA (\u20b9152.3) showing weakness",
+        "RSI at 44 supporting bearish pressure"
+      ],
+      "news": [
+        {
+          "ticker": "ASHOKLEY",
+          "headline": "Ashok Leyland Stock Price Falls Nearly 3% as November Vehicle Sales Rise 2% but Miss Street Estimates",
+          "source": "Kotak Neo",
+          "time": "Tue, 01 Dec 2026",
+          "sentiment": "NEGATIVE"
+        },
+        {
+          "ticker": "ASHOKLEY",
+          "headline": "Ashok Leyland Share Price Jumps Over 10%: What\u2019s Driving the Rally?",
+          "source": "India Infoline",
+          "time": "Thu, 05 Nov 2026",
+          "sentiment": "POSITIVE"
+        }
+      ]
+    },
+    {
       "ticker": "ADANIPORTS",
       "name": "Adani Ports",
       "sector": "Infrastructure",
-      "price": 1837.2,
-      "changePct": -0.04,
-      "direction": "BEARISH",
-      "confidence": 86,
-      "setup": "NR7 Squeeze",
-      "trigger": "Below \u20b91821.0",
-      "stopLoss": "\u20b91842.0",
-      "optionIdea": "1840 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.47,
-      "rsi": 33.5,
-      "ema20": 1884.67,
-      "reasons": [
-        "Trading below EMA (\u20b91884.7) showing weakness",
-        "Tight range compression before potential expansion",
-        "RSI at 34 supporting bearish pressure"
-      ],
-      "news": [
-        {
-          "ticker": "ADANIPORTS",
-          "headline": "Adani Ports & Special Economic Zone Ltd. Share Price Live Today",
-          "source": "CNBC TV18",
-          "time": "Fri, 11 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "ADANIPORTS",
-          "headline": "Adani Ports and Special Economic Zone (NSEI:ADANIPORTS) Stock Forecast & Analyst Predictions",
-          "source": "Simply Wall St",
-          "time": "Thu, 10 Dec 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
-    },
-    {
-      "ticker": "CHOLAFIN",
-      "name": "Cholamandalam Inv",
-      "sector": "Finance",
-      "price": 1745.7,
+      "price": 1825.4,
       "changePct": -0.64,
       "direction": "BEARISH",
-      "confidence": 86,
-      "setup": "NR7 Squeeze",
-      "trigger": "Below \u20b91736.7",
-      "stopLoss": "\u20b91759.3",
-      "optionIdea": "1740 PE",
+      "confidence": 76,
+      "setup": "Trend Setup",
+      "trigger": "Below \u20b91810.5",
+      "stopLoss": "\u20b91842.0",
+      "optionIdea": "1820 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.91,
-      "rsi": 29.3,
-      "ema20": 1787.56,
+      "volRatio": 0.41,
+      "rsi": 36.7,
+      "ema20": 1881.68,
       "reasons": [
-        "Trading below EMA (\u20b91787.6) showing weakness",
-        "Tight range compression before potential expansion",
-        "RSI at 29 supporting bearish pressure"
+        "Trading below EMA (\u20b91881.7) showing weakness",
+        "RSI at 37 supporting bearish pressure"
       ],
       "news": [
         {
-          "ticker": "CHOLAFIN",
-          "headline": "Cholamandalam Investment & Finance Company Ltd. Share Price Live Today",
-          "source": "CNBC TV18",
-          "time": "Tue, 15 Dec 2026",
+          "ticker": "ADANIPORTS",
+          "headline": "Adani Ports and Special Economic Zone Ltd (ADANIPORTS) Share Price Today, Live Chart and News",
+          "source": "TechGraph",
+          "time": "Fri, 11 Sep 2026",
           "sentiment": "NEUTRAL"
         },
         {
-          "ticker": "CHOLAFIN",
-          "headline": "Cholamandalam Inv stock gains 3%; Motilal Oswal retains Buy for 21% upside",
-          "source": "Business Standard",
-          "time": "Thu, 16 Apr 2026",
+          "ticker": "ADANIPORTS",
+          "headline": "Stock Picks Today: NSE, PhysicsWallah, Thermax, Adani Ports, And More On Brokerages' Radar",
+          "source": "NDTV Profit",
+          "time": "Thu, 03 Dec 2026",
           "sentiment": "POSITIVE"
-        }
-      ]
-    },
-    {
-      "ticker": "HAL",
-      "name": "Hindustan Aeronautics",
-      "sector": "Defence",
-      "price": 5485.0,
-      "changePct": -0.44,
-      "direction": "BULLISH",
-      "confidence": 80,
-      "setup": "NR7 Squeeze",
-      "trigger": "Above \u20b95567.0",
-      "stopLoss": "\u20b95479.5",
-      "optionIdea": "5500 CE",
-      "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 0.53,
-      "rsi": 85.6,
-      "ema20": 5293.19,
-      "reasons": [
-        "NR7 narrow range squeeze \u2014 breakout watch",
-        "Tight range compression before potential expansion"
-      ],
-      "news": [
-        {
-          "ticker": "HAL",
-          "headline": "Hindustan Aeronautics share price rises 3% on heavy volume; here's why",
-          "source": "Business Standard",
-          "time": "Tue, 06 Oct 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "HAL",
-          "headline": "Digilogic Systems Ltd Share Price Today,, Digilogic Systems Ltd Stock Price NSE, BSE",
-          "source": "Business Today",
-          "time": "Mon, 14 Dec 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
-    },
-    {
-      "ticker": "JIOFIN",
-      "name": "Jio Financial Services",
-      "sector": "Finance",
-      "price": 210.55,
-      "changePct": -0.89,
-      "direction": "BEARISH",
-      "confidence": 78,
-      "setup": "NR7 Squeeze",
-      "trigger": "Below \u20b9210.6",
-      "stopLoss": "\u20b9213.9",
-      "optionIdea": "210 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.97,
-      "rsi": 18.2,
-      "ema20": 217.62,
-      "reasons": [
-        "Trading below EMA (\u20b9217.6) showing weakness",
-        "Tight range compression before potential expansion"
-      ],
-      "news": [
-        {
-          "ticker": "JIOFIN",
-          "headline": "Jio Financial Services Q2 Results FY27: Total Income Reaches \u20b91,699 Crore, But Consolidated Profit Declines To \u20b9340 Crore",
-          "source": "Kotak Neo",
-          "time": "Fri, 16 Oct 2026",
-          "sentiment": "POSITIVE"
-        },
-        {
-          "ticker": "JIOFIN",
-          "headline": "JIOFIN Forecast \u2014 Price Target \u2014 Prediction for 2027",
-          "source": "TradingView",
-          "time": "Thu, 25 Jun 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
-    },
-    {
-      "ticker": "HDFCBANK",
-      "name": "HDFC Bank",
-      "sector": "Banking",
-      "price": 879.0,
-      "changePct": 0.55,
-      "direction": "BULLISH",
-      "confidence": 76,
-      "setup": "Trend Setup",
-      "trigger": "Above \u20b9880.6",
-      "stopLoss": "\u20b9868.5",
-      "optionIdea": "880 CE",
-      "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 0.77,
-      "rsi": 59.0,
-      "ema20": 857.89,
-      "reasons": [
-        "Trading above EMA (\u20b9857.9) with positive bias",
-        "RSI at 59 supporting bullish momentum"
-      ],
-      "news": [
-        {
-          "ticker": "HDFCBANK",
-          "headline": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History",
-          "source": "Yahoo! Finance Canada",
-          "time": "Tue, 15 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "HDFCBANK",
-          "headline": "HDFCBANK Option Chain: Live NSE Option Chain Data, OI & Price",
-          "source": "Kotak Neo",
-          "time": "Mon, 14 Dec 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
-    },
-    {
-      "ticker": "INFY",
-      "name": "Infosys",
-      "sector": "IT",
-      "price": 1127.8,
-      "changePct": -3.12,
-      "direction": "BEARISH",
-      "confidence": 76,
-      "setup": "Trend Setup",
-      "trigger": "Below \u20b91117.1",
-      "stopLoss": "\u20b91155.5",
-      "optionIdea": "1120 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.01,
-      "rsi": 41.5,
-      "ema20": 1173.65,
-      "reasons": [
-        "Trading below EMA (\u20b91173.7) showing weakness",
-        "RSI at 41 supporting bearish pressure"
-      ],
-      "news": [
-        {
-          "ticker": "INFY",
-          "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
-          "source": "Yahoo Finance UK",
-          "time": "Mon, 14 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "INFY",
-          "headline": "Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rules Weigh on IT Stocks",
-          "source": "Kotak Neo",
-          "time": "Fri, 11 Dec 2026",
-          "sentiment": "NEGATIVE"
-        }
-      ]
-    },
-    {
-      "ticker": "TCS",
-      "name": "Tata Consultancy Services",
-      "sector": "IT",
-      "price": 2562.1,
-      "changePct": -2.58,
-      "direction": "BEARISH",
-      "confidence": 76,
-      "setup": "Trend Setup",
-      "trigger": "Below \u20b92562.1",
-      "stopLoss": "\u20b92621.3",
-      "optionIdea": "2550 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.14,
-      "rsi": 43.5,
-      "ema20": 2570.09,
-      "reasons": [
-        "Trading below EMA (\u20b92570.1) showing weakness",
-        "RSI at 43 supporting bearish pressure"
-      ],
-      "news": [
-        {
-          "ticker": "TCS",
-          "headline": "Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history",
-          "source": "Yahoo Finance Singapore",
-          "time": "Tue, 15 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "TCS",
-          "headline": "SRIT India Ltd Share Price Today,, SRIT Share Price NSE, BSE",
-          "source": "Business Today",
-          "time": "Wed, 16 Dec 2026",
-          "sentiment": "NEUTRAL"
         }
       ]
     }
@@ -573,35 +565,21 @@
       "ticker": "RELIANCE",
       "headline": "Reliance Industries Share Price - Live NSE: RELIANCE Stock Price & Chart",
       "source": "Upstox",
-      "time": "Wed, 16 Dec 2026",
+      "time": "Tue, 15 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "RELIANCE",
-      "headline": "Reliance Industries Limited (RELIANCE.NS) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "time": "Tue, 15 Dec 2026",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "ticker": "HDFCBANK",
-      "headline": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "time": "Tue, 15 Dec 2026",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "ticker": "HDFCBANK",
-      "headline": "HDFCBANK Option Chain: Live NSE Option Chain Data, OI & Price",
+      "headline": "Reliance Industries Share Price Gains as RIL Agrees to Pay \u20b916,371 Crore to Settle KG Basin Gas Dispute",
       "source": "Kotak Neo",
-      "time": "Mon, 14 Dec 2026",
-      "sentiment": "NEUTRAL"
+      "time": "Fri, 11 Dec 2026",
+      "sentiment": "POSITIVE"
     },
     {
       "ticker": "ICICIBANK",
-      "headline": "ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDFC Bank",
+      "headline": "ICICI Bank Corporate Actions: Latest Updates & Details",
       "source": "Kotak Neo",
-      "time": "Mon, 07 Dec 2026",
+      "time": "Thu, 17 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
@@ -613,17 +591,17 @@
     },
     {
       "ticker": "INFY",
-      "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
-      "source": "Yahoo Finance UK",
-      "time": "Mon, 14 Dec 2026",
+      "headline": "Infosys Share Price - Live NSE: INFY Stock Price & Chart",
+      "source": "Upstox",
+      "time": "Wed, 16 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "INFY",
-      "headline": "Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rules Weigh on IT Stocks",
-      "source": "Kotak Neo",
-      "time": "Fri, 11 Dec 2026",
-      "sentiment": "NEGATIVE"
+      "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "time": "Wed, 16 Dec 2026",
+      "sentiment": "NEUTRAL"
     },
     {
       "ticker": "TCS",
@@ -634,23 +612,37 @@
     },
     {
       "ticker": "TCS",
-      "headline": "SRIT India Ltd Share Price Today,, SRIT Share Price NSE, BSE",
-      "source": "Business Today",
+      "headline": "TCS Share Price Rises Over 3% to \u20b92,461 Today After Jumping Nearly 5% as Indian IT Stocks Rally",
+      "source": "Kotak Neo",
+      "time": "Mon, 23 Nov 2026",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "ticker": "LT",
+      "headline": "Larsen & Toubro Share Price - Live NSE: LT Stock Price & Chart",
+      "source": "Upstox",
       "time": "Wed, 16 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
-      "ticker": "SBIN",
-      "headline": "State Bank of India (SBIN.NS) stock price, news, quote and history",
-      "source": "Yahoo Finance Singapore",
-      "time": "Sun, 13 Dec 2026",
+      "ticker": "LT",
+      "headline": "LT Share Price Today - Larsen & Toubro on NSE/BSE",
+      "source": "scanx.trade",
+      "time": "Tue, 15 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
-      "ticker": "SBIN",
-      "headline": "SBI Share Price - Live NSE: SBIN Stock Price & Chart",
-      "source": "Upstox",
-      "time": "Tue, 15 Dec 2026",
+      "ticker": "KOTAKBANK",
+      "headline": "Social Worth Technologies Share Price Today Live NSE/BSE Graph & Chart",
+      "source": "Kotak Neo",
+      "time": "Thu, 17 Dec 2026",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "ticker": "KOTAKBANK",
+      "headline": "SBI vs Kotak Mahindra Bank Share: Returns, P/E, ROE and Q2 FY27",
+      "source": "Univest",
+      "time": "Wed, 16 Dec 2026",
       "sentiment": "NEUTRAL"
     }
   ]

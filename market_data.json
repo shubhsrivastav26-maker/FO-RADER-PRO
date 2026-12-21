@@ -1,27 +1,27 @@
 {
-  "lastUpdated": "21 Dec 2026, 03:31 PM IST",
+  "lastUpdated": "21 Dec 2026, 05:09 PM IST",
   "totalScanned": 39,
   "stocks": [
     {
       "ticker": "HDFCBANK",
       "name": "HDFC Bank",
       "sector": "Banking",
-      "price": 872.15,
-      "changePct": -0.49,
+      "price": 868.45,
+      "changePct": -0.91,
       "direction": "BULLISH",
       "confidence": 88,
       "setup": "NR7 Squeeze",
       "trigger": "Above \u20b9879.0",
-      "stopLoss": "\u20b9870.5",
+      "stopLoss": "\u20b9868.5",
       "optionIdea": "870 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 0.66,
-      "rsi": 52.8,
-      "ema20": 862.21,
+      "volRatio": 0.77,
+      "rsi": 50.3,
+      "ema20": 861.86,
       "reasons": [
         "NR7 narrow range squeeze \u2014 breakout watch",
         "Tight range compression before potential expansion",
-        "RSI at 53 supporting bullish momentum"
+        "RSI at 50 supporting bullish momentum"
       ],
       "news": [
         {
@@ -44,8 +44,8 @@
       "ticker": "INFY",
       "name": "Infosys",
       "sector": "IT",
-      "price": 1114.8,
-      "changePct": 1.45,
+      "price": 1115.0,
+      "changePct": 1.47,
       "direction": "BEARISH",
       "confidence": 88,
       "setup": "NR7 Squeeze",
@@ -53,9 +53,9 @@
       "stopLoss": "\u20b91123.8",
       "optionIdea": "1120 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.35,
+      "volRatio": 0.4,
       "rsi": 39.8,
-      "ema20": 1151.61,
+      "ema20": 1151.63,
       "reasons": [
         "NR7 narrow range squeeze \u2014 breakout watch",
         "Tight range compression before potential expansion",
@@ -79,87 +79,11 @@
       ]
     },
     {
-      "ticker": "KOTAKBANK",
-      "name": "Kotak Mahindra Bank",
-      "sector": "Banking",
-      "price": 520.55,
-      "changePct": -0.06,
-      "direction": "BULLISH",
-      "confidence": 88,
-      "setup": "NR7 Squeeze",
-      "trigger": "Above \u20b9525.0",
-      "stopLoss": "\u20b9517.5",
-      "optionIdea": "520 CE",
-      "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 1.05,
-      "rsi": 50.7,
-      "ema20": 516.0,
-      "reasons": [
-        "NR7 narrow range squeeze \u2014 breakout watch",
-        "Tight range compression before potential expansion",
-        "RSI at 51 supporting bullish momentum"
-      ],
-      "news": [
-        {
-          "ticker": "KOTAKBANK",
-          "headline": "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday, Dec 21 | Full list here",
-          "source": "Livemint",
-          "time": "Mon, 21 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "KOTAKBANK",
-          "headline": "Kotak Mahindra Bank Gets RBI Approval to Acquire Up to 9.99% Stake in IndusInd Bank Within One Year",
-          "source": "Kotak Neo",
-          "time": "Sat, 19 Dec 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
-    },
-    {
-      "ticker": "MARUTI",
-      "name": "Maruti Suzuki",
-      "sector": "Auto",
-      "price": 13581.0,
-      "changePct": 0.04,
-      "direction": "BEARISH",
-      "confidence": 88,
-      "setup": "NR7 Squeeze",
-      "trigger": "Below \u20b913502.0",
-      "stopLoss": "\u20b913626.0",
-      "optionIdea": "13600 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.64,
-      "rsi": 49.0,
-      "ema20": 13687.66,
-      "reasons": [
-        "NR7 narrow range squeeze \u2014 breakout watch",
-        "Tight range compression before potential expansion",
-        "RSI at 49 supporting bearish pressure"
-      ],
-      "news": [
-        {
-          "ticker": "MARUTI",
-          "headline": "Maruti Suzuki Share Price",
-          "source": "Upstox",
-          "time": "Fri, 18 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "MARUTI",
-          "headline": "Maruti Suzuki Share Price Ends Flat, Company Announces Price Hike of Upto \u20b930,000 in January 2027",
-          "source": "Kotak Neo",
-          "time": "Tue, 15 Dec 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
-    },
-    {
       "ticker": "ASHOKLEY",
       "name": "Ashok Leyland",
       "sector": "Auto",
-      "price": 144.33,
-      "changePct": -1.53,
+      "price": 144.05,
+      "changePct": -1.72,
       "direction": "BEARISH",
       "confidence": 88,
       "setup": "Volume Surge",
@@ -167,13 +91,13 @@
       "stopLoss": "\u20b9147.2",
       "optionIdea": "145 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.68,
-      "rsi": 42.9,
-      "ema20": 150.81,
+      "volRatio": 1.71,
+      "rsi": 42.4,
+      "ema20": 150.79,
       "reasons": [
         "Trading below EMA (\u20b9150.8) showing weakness",
         "Volume 1.7x vs recent average",
-        "RSI at 43 supporting bearish pressure"
+        "RSI at 42 supporting bearish pressure"
       ],
       "news": [
         {
@@ -193,11 +117,49 @@
       ]
     },
     {
+      "ticker": "TITAN",
+      "name": "Titan Company",
+      "sector": "Consumer",
+      "price": 4742.0,
+      "changePct": 1.7,
+      "direction": "BULLISH",
+      "confidence": 88,
+      "setup": "Volume Surge",
+      "trigger": "Above \u20b94772.4",
+      "stopLoss": "\u20b94628.0",
+      "optionIdea": "4750 CE",
+      "strategy": "Long Call / Bull Call Spread",
+      "volRatio": 1.22,
+      "rsi": 52.0,
+      "ema20": 4716.69,
+      "reasons": [
+        "Trading above EMA (\u20b94716.7) with positive bias",
+        "Volume 1.2x vs recent average",
+        "RSI at 52 supporting bullish momentum"
+      ],
+      "news": [
+        {
+          "ticker": "TITAN",
+          "headline": "Titan (NSEI:TITAN) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "time": "Thu, 17 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "TITAN",
+          "headline": "Jewellery Stocks Rally Ahead of US Fed Rate Decision; Titan, Kalyan Jewellers and PC Jeweller Gain",
+          "source": "Kotak Neo",
+          "time": "Mon, 07 Dec 2026",
+          "sentiment": "POSITIVE"
+        }
+      ]
+    },
+    {
       "ticker": "WIPRO",
       "name": "Wipro",
       "sector": "IT",
-      "price": 188.9,
-      "changePct": 1.12,
+      "price": 189.6,
+      "changePct": 1.5,
       "direction": "BEARISH",
       "confidence": 88,
       "setup": "NR7 Squeeze",
@@ -205,13 +167,13 @@
       "stopLoss": "\u20b9190.8",
       "optionIdea": "190 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.48,
-      "rsi": 41.2,
-      "ema20": 192.53,
+      "volRatio": 0.54,
+      "rsi": 42.2,
+      "ema20": 192.6,
       "reasons": [
         "NR7 narrow range squeeze \u2014 breakout watch",
         "Tight range compression before potential expansion",
-        "RSI at 41 supporting bearish pressure"
+        "RSI at 42 supporting bearish pressure"
       ],
       "news": [
         {
@@ -223,9 +185,47 @@
         },
         {
           "ticker": "WIPRO",
-          "headline": "Wipro Share Price Today, Wipro Stock Price Live NSE/BSE Updates",
-          "source": "The Economic Times",
-          "time": "Thu, 17 Dec 2026",
+          "headline": "Wipro Share/Stock Price Live Today Live NSE/BSE",
+          "source": "BusinessLine",
+          "time": "Fri, 18 Dec 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
+    },
+    {
+      "ticker": "BPCL",
+      "name": "BPCL",
+      "sector": "Energy",
+      "price": 297.0,
+      "changePct": -0.07,
+      "direction": "BEARISH",
+      "confidence": 88,
+      "setup": "Volume Surge",
+      "trigger": "Below \u20b9294.3",
+      "stopLoss": "\u20b9300.0",
+      "optionIdea": "295 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 1.69,
+      "rsi": 44.0,
+      "ema20": 299.51,
+      "reasons": [
+        "Trading below EMA (\u20b9299.5) showing weakness",
+        "Volume 1.7x vs recent average",
+        "RSI at 44 supporting bearish pressure"
+      ],
+      "news": [
+        {
+          "ticker": "BPCL",
+          "headline": "BPCL Share Price",
+          "source": "Upstox",
+          "time": "Sat, 19 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "BPCL",
+          "headline": "BPCL Share Price Today - Bharat Petroleum on NSE/BSE",
+          "source": "scanx.trade",
+          "time": "Sat, 19 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -234,8 +234,8 @@
       "ticker": "TCS",
       "name": "Tata Consultancy Services",
       "sector": "IT",
-      "price": 2505.0,
-      "changePct": -1.38,
+      "price": 2513.7,
+      "changePct": -1.04,
       "direction": "BEARISH",
       "confidence": 86,
       "setup": "NR7 Squeeze",
@@ -243,13 +243,13 @@
       "stopLoss": "\u20b92539.9",
       "optionIdea": "2500 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.78,
-      "rsi": 40.4,
-      "ema20": 2564.23,
+      "volRatio": 0.84,
+      "rsi": 41.0,
+      "ema20": 2565.05,
       "reasons": [
-        "Trading below EMA (\u20b92564.2) showing weakness",
+        "Trading below EMA (\u20b92565.1) showing weakness",
         "Tight range compression before potential expansion",
-        "RSI at 40 supporting bearish pressure"
+        "RSI at 41 supporting bearish pressure"
       ],
       "news": [
         {
@@ -272,8 +272,8 @@
       "ticker": "AXISBANK",
       "name": "Axis Bank",
       "sector": "Banking",
-      "price": 1394.9,
-      "changePct": -0.75,
+      "price": 1392.5,
+      "changePct": -0.92,
       "direction": "BEARISH",
       "confidence": 86,
       "setup": "NR7 Squeeze",
@@ -281,11 +281,11 @@
       "stopLoss": "\u20b91405.4",
       "optionIdea": "1400 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.52,
-      "rsi": 46.3,
-      "ema20": 1421.3,
+      "volRatio": 0.62,
+      "rsi": 45.7,
+      "ema20": 1421.07,
       "reasons": [
-        "Trading below EMA (\u20b91421.3) showing weakness",
+        "Trading below EMA (\u20b91421.1) showing weakness",
         "Tight range compression before potential expansion",
         "RSI at 46 supporting bearish pressure"
       ],
@@ -307,25 +307,63 @@
       ]
     },
     {
+      "ticker": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
+      "sector": "Banking",
+      "price": 522.0,
+      "changePct": 0.22,
+      "direction": "BULLISH",
+      "confidence": 86,
+      "setup": "NR7 Squeeze",
+      "trigger": "Above \u20b9525.0",
+      "stopLoss": "\u20b9517.5",
+      "optionIdea": "520 CE",
+      "strategy": "Long Call / Bull Call Spread",
+      "volRatio": 1.1,
+      "rsi": 51.9,
+      "ema20": 516.14,
+      "reasons": [
+        "Trading above EMA (\u20b9516.1) with positive bias",
+        "Tight range compression before potential expansion",
+        "RSI at 52 supporting bullish momentum"
+      ],
+      "news": [
+        {
+          "ticker": "KOTAKBANK",
+          "headline": "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday, Dec 21 | Full list here",
+          "source": "Livemint",
+          "time": "Mon, 21 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "KOTAKBANK",
+          "headline": "Kotak Mahindra Bank Gets RBI Approval to Acquire Up to 9.99% Stake in IndusInd Bank Within One Year",
+          "source": "Kotak Neo",
+          "time": "Sat, 19 Dec 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
+    },
+    {
       "ticker": "M&M",
       "name": "Mahindra & Mahindra",
       "sector": "Auto",
-      "price": 3468.6,
-      "changePct": 0.19,
+      "price": 3484.6,
+      "changePct": 0.65,
       "direction": "BULLISH",
       "confidence": 86,
       "setup": "NR7 Squeeze",
       "trigger": "Above \u20b93489.1",
       "stopLoss": "\u20b93451.0",
-      "optionIdea": "3450 CE",
+      "optionIdea": "3500 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 0.51,
-      "rsi": 56.3,
-      "ema20": 3462.42,
+      "volRatio": 0.56,
+      "rsi": 58.1,
+      "ema20": 3463.95,
       "reasons": [
-        "Trading above EMA (\u20b93462.4) with positive bias",
+        "Trading above EMA (\u20b93463.9) with positive bias",
         "Tight range compression before potential expansion",
-        "RSI at 56 supporting bullish momentum"
+        "RSI at 58 supporting bullish momentum"
       ],
       "news": [
         {
@@ -348,8 +386,8 @@
       "ticker": "NTPC",
       "name": "NTPC",
       "sector": "Power",
-      "price": 318.25,
-      "changePct": -1.33,
+      "price": 319.05,
+      "changePct": -1.09,
       "direction": "BEARISH",
       "confidence": 86,
       "setup": "NR7 Squeeze",
@@ -357,13 +395,13 @@
       "stopLoss": "\u20b9321.0",
       "optionIdea": "320 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.59,
-      "rsi": 39.9,
-      "ema20": 319.75,
+      "volRatio": 0.64,
+      "rsi": 40.7,
+      "ema20": 319.82,
       "reasons": [
-        "Trading below EMA (\u20b9319.7) showing weakness",
+        "Trading below EMA (\u20b9319.8) showing weakness",
         "Tight range compression before potential expansion",
-        "RSI at 40 supporting bearish pressure"
+        "RSI at 41 supporting bearish pressure"
       ],
       "news": [
         {
@@ -386,8 +424,8 @@
       "ticker": "DLF",
       "name": "DLF",
       "sector": "Realty",
-      "price": 787.8,
-      "changePct": -0.66,
+      "price": 791.1,
+      "changePct": -0.24,
       "direction": "BEARISH",
       "confidence": 86,
       "setup": "NR7 Squeeze",
@@ -395,13 +433,13 @@
       "stopLoss": "\u20b9792.2",
       "optionIdea": "790 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.38,
-      "rsi": 43.4,
-      "ema20": 797.22,
+      "volRatio": 0.4,
+      "rsi": 44.5,
+      "ema20": 797.53,
       "reasons": [
-        "Trading below EMA (\u20b9797.2) showing weakness",
+        "Trading below EMA (\u20b9797.5) showing weakness",
         "Tight range compression before potential expansion",
-        "RSI at 43 supporting bearish pressure"
+        "RSI at 44 supporting bearish pressure"
       ],
       "news": []
     },
@@ -418,7 +456,7 @@
       "stopLoss": "\u20b9389.5",
       "optionIdea": "385 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.38,
+      "volRatio": 0.42,
       "rsi": 39.6,
       "ema20": 386.93,
       "reasons": [
@@ -426,41 +464,56 @@
         "Tight range compression before potential expansion",
         "RSI at 40 supporting bearish pressure"
       ],
-      "news": []
+      "news": [
+        {
+          "ticker": "COALINDIA",
+          "headline": "Coal India Share Price - Live NSE: COALINDIA Stock Price & Chart",
+          "source": "Upstox",
+          "time": "Fri, 18 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "COALINDIA",
+          "headline": "Coal India Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date",
+          "source": "Kotak Neo",
+          "time": "Sat, 19 Dec 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
     },
     {
-      "ticker": "POWERGRID",
-      "name": "Power Grid Corp",
-      "sector": "Power",
-      "price": 266.35,
-      "changePct": -0.02,
-      "direction": "BULLISH",
+      "ticker": "MARUTI",
+      "name": "Maruti Suzuki",
+      "sector": "Auto",
+      "price": 13639.0,
+      "changePct": 0.46,
+      "direction": "BEARISH",
       "confidence": 80,
       "setup": "NR7 Squeeze",
-      "trigger": "Above \u20b9267.2",
-      "stopLoss": "\u20b9265.1",
-      "optionIdea": "265 CE",
-      "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 0.38,
-      "rsi": 43.7,
-      "ema20": 265.99,
+      "trigger": "Below \u20b913502.0",
+      "stopLoss": "\u20b913639.0",
+      "optionIdea": "13650 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 0.71,
+      "rsi": 51.9,
+      "ema20": 13693.18,
       "reasons": [
         "NR7 narrow range squeeze \u2014 breakout watch",
         "Tight range compression before potential expansion"
       ],
       "news": [
         {
-          "ticker": "POWERGRID",
-          "headline": "Power Grid Corp Share Price - Live NSE: POWERGRID Stock Price & Chart",
+          "ticker": "MARUTI",
+          "headline": "Maruti Suzuki Share Price",
           "source": "Upstox",
           "time": "Fri, 18 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
-          "ticker": "POWERGRID",
-          "headline": "Power Grid Corporation of India Limited (POWERGRID.NS) Stock Price, News, Quote & History",
-          "source": "Yahoo! Finance Canada",
-          "time": "Fri, 18 Dec 2026",
+          "ticker": "MARUTI",
+          "headline": "Maruti Suzuki Share Price Ends Flat, Company Announces Price Hike of Upto \u20b930,000 in January 2027",
+          "source": "Kotak Neo",
+          "time": "Tue, 15 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -469,8 +522,8 @@
       "ticker": "HAL",
       "name": "Hindustan Aeronautics",
       "sector": "Defence",
-      "price": 5763.0,
-      "changePct": 3.62,
+      "price": 5762.5,
+      "changePct": 3.61,
       "direction": "BULLISH",
       "confidence": 80,
       "setup": "Volume Surge",
@@ -478,11 +531,11 @@
       "stopLoss": "\u20b95708.0",
       "optionIdea": "5750 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 5.49,
+      "volRatio": 5.51,
       "rsi": 75.1,
-      "ema20": 5372.06,
+      "ema20": 5372.01,
       "reasons": [
-        "Trading above EMA (\u20b95372.1) with positive bias",
+        "Trading above EMA (\u20b95372.0) with positive bias",
         "Volume 5.5x vs recent average"
       ],
       "news": [
@@ -499,43 +552,6 @@
           "source": "NDTV Profit",
           "time": "Mon, 21 Dec 2026",
           "sentiment": "POSITIVE"
-        }
-      ]
-    },
-    {
-      "ticker": "ADANIENT",
-      "name": "Adani Enterprises",
-      "sector": "Conglomerate",
-      "price": 2267.1,
-      "changePct": -4.98,
-      "direction": "BEARISH",
-      "confidence": 80,
-      "setup": "Volume Surge",
-      "trigger": "Below \u20b92170.0",
-      "stopLoss": "\u20b92307.9",
-      "optionIdea": "2250 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 47.79,
-      "rsi": 3.4,
-      "ema20": 2505.67,
-      "reasons": [
-        "Trading below EMA (\u20b92505.7) showing weakness",
-        "Volume 47.8x vs recent average"
-      ],
-      "news": [
-        {
-          "ticker": "ADANIENT",
-          "headline": "Adani Enterprises sinks 9% on heavy volume; stock hits 8-month low",
-          "source": "Business Standard",
-          "time": "Mon, 21 Dec 2026",
-          "sentiment": "NEGATIVE"
-        },
-        {
-          "ticker": "ADANIENT",
-          "headline": "Adani Enterprises Limited (ADANIENT.NS) Stock Price, News, Quote & History",
-          "source": "Yahoo! Finance Canada",
-          "time": "Fri, 18 Dec 2026",
-          "sentiment": "NEUTRAL"
         }
       ]
     }

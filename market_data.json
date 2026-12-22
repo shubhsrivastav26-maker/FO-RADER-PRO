@@ -1,13 +1,89 @@
 {
-  "lastUpdated": "22 Dec 2026, 03:17 PM IST",
+  "lastUpdated": "22 Dec 2026, 04:46 PM IST",
   "totalScanned": 39,
   "stocks": [
+    {
+      "ticker": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
+      "sector": "Banking",
+      "price": 514.25,
+      "changePct": -1.48,
+      "direction": "BEARISH",
+      "confidence": 88,
+      "setup": "Volume Surge",
+      "trigger": "Below \u20b9511.6",
+      "stopLoss": "\u20b9521.2",
+      "optionIdea": "510 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 1.24,
+      "rsi": 46.2,
+      "ema20": 515.96,
+      "reasons": [
+        "Trading below EMA (\u20b9516.0) showing weakness",
+        "Volume 1.2x vs recent average",
+        "RSI at 46 supporting bearish pressure"
+      ],
+      "news": [
+        {
+          "ticker": "KOTAKBANK",
+          "headline": "Kotak Mahindra Bank Gets RBI Approval to Acquire Up to 9.99% Stake in IndusInd Bank Within One Year",
+          "source": "Kotak Neo",
+          "time": "Sat, 19 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "KOTAKBANK",
+          "headline": "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday, Dec 21 | Full list here",
+          "source": "Livemint",
+          "time": "Mon, 21 Dec 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
+    },
+    {
+      "ticker": "NTPC",
+      "name": "NTPC",
+      "sector": "Power",
+      "price": 317.9,
+      "changePct": -0.36,
+      "direction": "BEARISH",
+      "confidence": 88,
+      "setup": "Volume Surge",
+      "trigger": "Below \u20b9313.2",
+      "stopLoss": "\u20b9318.8",
+      "optionIdea": "320 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 1.23,
+      "rsi": 41.8,
+      "ema20": 319.64,
+      "reasons": [
+        "Trading below EMA (\u20b9319.6) showing weakness",
+        "Volume 1.2x vs recent average",
+        "RSI at 42 supporting bearish pressure"
+      ],
+      "news": [
+        {
+          "ticker": "NTPC",
+          "headline": "NTPCGREEN Share Price Today - NTPC Green Energy on NSE/BSE",
+          "source": "scanx.trade",
+          "time": "Fri, 18 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "NTPC",
+          "headline": "NTPC Green Energy Corporate Actions: Latest Updates & Details",
+          "source": "Kotak Neo",
+          "time": "Thu, 17 Dec 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
+    },
     {
       "ticker": "ASHOKLEY",
       "name": "Ashok Leyland",
       "sector": "Auto",
-      "price": 141.93,
-      "changePct": -1.47,
+      "price": 142.0,
+      "changePct": -1.42,
       "direction": "BEARISH",
       "confidence": 88,
       "setup": "Volume Surge",
@@ -15,12 +91,12 @@
       "stopLoss": "\u20b9144.6",
       "optionIdea": "140 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 2.56,
-      "rsi": 30.4,
-      "ema20": 149.94,
+      "volRatio": 2.68,
+      "rsi": 30.5,
+      "ema20": 149.95,
       "reasons": [
-        "Trading below EMA (\u20b9149.9) showing weakness",
-        "Volume 2.6x vs recent average",
+        "Trading below EMA (\u20b9150.0) showing weakness",
+        "Volume 2.7x vs recent average",
         "RSI at 30 supporting bearish pressure"
       ],
       "news": [
@@ -41,11 +117,87 @@
       ]
     },
     {
+      "ticker": "TITAN",
+      "name": "Titan Company",
+      "sector": "Consumer",
+      "price": 4800.0,
+      "changePct": 1.22,
+      "direction": "BULLISH",
+      "confidence": 88,
+      "setup": "Volume Surge",
+      "trigger": "Above \u20b94802.7",
+      "stopLoss": "\u20b94716.6",
+      "optionIdea": "4800 CE",
+      "strategy": "Long Call / Bull Call Spread",
+      "volRatio": 1.24,
+      "rsi": 63.6,
+      "ema20": 4724.62,
+      "reasons": [
+        "Trading above EMA (\u20b94724.6) with positive bias",
+        "Volume 1.2x vs recent average",
+        "RSI at 64 supporting bullish momentum"
+      ],
+      "news": [
+        {
+          "ticker": "TITAN",
+          "headline": "Titan (NSEI:TITAN) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "time": "Thu, 17 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "TITAN",
+          "headline": "Titan Share Price Falls 4% As Q2 FY27 Jewellery Growth Misses Expectations",
+          "source": "Kotak Neo",
+          "time": "Wed, 07 Oct 2026",
+          "sentiment": "POSITIVE"
+        }
+      ]
+    },
+    {
+      "ticker": "BANKBARODA",
+      "name": "Bank of Baroda",
+      "sector": "Banking",
+      "price": 290.3,
+      "changePct": 0.47,
+      "direction": "BULLISH",
+      "confidence": 88,
+      "setup": "Volume Surge",
+      "trigger": "Above \u20b9290.3",
+      "stopLoss": "\u20b9281.6",
+      "optionIdea": "290 CE",
+      "strategy": "Long Call / Bull Call Spread",
+      "volRatio": 1.23,
+      "rsi": 58.4,
+      "ema20": 288.81,
+      "reasons": [
+        "Trading above EMA (\u20b9288.8) with positive bias",
+        "Volume 1.2x vs recent average",
+        "RSI at 58 supporting bullish momentum"
+      ],
+      "news": [
+        {
+          "ticker": "BANKBARODA",
+          "headline": "Bank of Baroda Share Price - Live NSE: BANKBARODA Stock Price & Chart",
+          "source": "Upstox",
+          "time": "Sun, 20 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "BANKBARODA",
+          "headline": "Bank Of Baroda Share Price Rises After Q2 Profit Jumps 36%; NSE Stake Sale Adds \u20b91,340 Crore",
+          "source": "Kotak Neo",
+          "time": "Mon, 02 Nov 2026",
+          "sentiment": "POSITIVE"
+        }
+      ]
+    },
+    {
       "ticker": "TRENT",
       "name": "Trent",
       "sector": "Retail",
-      "price": 3229.7,
-      "changePct": -0.16,
+      "price": 3225.2,
+      "changePct": -0.3,
       "direction": "BEARISH",
       "confidence": 86,
       "setup": "NR7 Squeeze",
@@ -53,11 +205,11 @@
       "stopLoss": "\u20b93252.3",
       "optionIdea": "3250 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.37,
-      "rsi": 28.4,
-      "ema20": 3243.15,
+      "volRatio": 0.42,
+      "rsi": 28.2,
+      "ema20": 3242.72,
       "reasons": [
-        "Trading below EMA (\u20b93243.2) showing weakness",
+        "Trading below EMA (\u20b93242.7) showing weakness",
         "Tight range compression before potential expansion",
         "RSI at 28 supporting bearish pressure"
       ],
@@ -82,7 +234,7 @@
       "ticker": "ADANIENT",
       "name": "Adani Enterprises",
       "sector": "Conglomerate",
-      "price": 2268.2,
+      "price": 2268.3,
       "changePct": 0.11,
       "direction": "BEARISH",
       "confidence": 80,
@@ -91,7 +243,7 @@
       "stopLoss": "\u20b92287.9",
       "optionIdea": "2250 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.34,
+      "volRatio": 0.37,
       "rsi": 4.1,
       "ema20": 2482.95,
       "reasons": [
@@ -119,8 +271,8 @@
       "ticker": "JIOFIN",
       "name": "Jio Financial Services",
       "sector": "Finance",
-      "price": 201.61,
-      "changePct": -1.41,
+      "price": 201.78,
+      "changePct": -1.33,
       "direction": "BEARISH",
       "confidence": 80,
       "setup": "Volume Surge",
@@ -128,12 +280,12 @@
       "stopLoss": "\u20b9205.3",
       "optionIdea": "200 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.99,
-      "rsi": 13.9,
-      "ema20": 213.15,
+      "volRatio": 2.16,
+      "rsi": 14.0,
+      "ema20": 213.17,
       "reasons": [
-        "Trading below EMA (\u20b9213.1) showing weakness",
-        "Volume 2.0x vs recent average"
+        "Trading below EMA (\u20b9213.2) showing weakness",
+        "Volume 2.2x vs recent average"
       ],
       "news": [
         {
@@ -153,48 +305,11 @@
       ]
     },
     {
-      "ticker": "COALINDIA",
-      "name": "Coal India",
-      "sector": "Mining",
-      "price": 387.95,
-      "changePct": 0.27,
-      "direction": "BULLISH",
-      "confidence": 78,
-      "setup": "NR7 Squeeze",
-      "trigger": "Above \u20b9388.0",
-      "stopLoss": "\u20b9384.0",
-      "optionIdea": "390 CE",
-      "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 0.37,
-      "rsi": 43.6,
-      "ema20": 387.02,
-      "reasons": [
-        "Trading above EMA (\u20b9387.0) with positive bias",
-        "Tight range compression before potential expansion"
-      ],
-      "news": [
-        {
-          "ticker": "COALINDIA",
-          "headline": "MAHANADI COALFIELDS LTD Share Price",
-          "source": "Upstox",
-          "time": "Tue, 22 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "COALINDIA",
-          "headline": "Coal India Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date",
-          "source": "Kotak Neo",
-          "time": "Sat, 19 Dec 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
-    },
-    {
       "ticker": "BPCL",
       "name": "BPCL",
       "sector": "Energy",
-      "price": 295.5,
-      "changePct": -0.51,
+      "price": 296.05,
+      "changePct": -0.32,
       "direction": "BEARISH",
       "confidence": 78,
       "setup": "NR7 Squeeze",
@@ -202,11 +317,11 @@
       "stopLoss": "\u20b9296.4",
       "optionIdea": "295 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.44,
-      "rsi": 56.3,
-      "ema20": 299.13,
+      "volRatio": 0.53,
+      "rsi": 57.2,
+      "ema20": 299.18,
       "reasons": [
-        "Trading below EMA (\u20b9299.1) showing weakness",
+        "Trading below EMA (\u20b9299.2) showing weakness",
         "Tight range compression before potential expansion"
       ],
       "news": [
@@ -230,8 +345,8 @@
       "ticker": "ICICIBANK",
       "name": "ICICI Bank",
       "sector": "Banking",
-      "price": 1622.0,
-      "changePct": -0.15,
+      "price": 1620.0,
+      "changePct": -0.27,
       "direction": "BEARISH",
       "confidence": 76,
       "setup": "Trend Setup",
@@ -239,11 +354,11 @@
       "stopLoss": "\u20b91635.3",
       "optionIdea": "1620 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.77,
-      "rsi": 42.5,
-      "ema20": 1639.29,
+      "volRatio": 0.93,
+      "rsi": 42.0,
+      "ema20": 1639.1,
       "reasons": [
-        "Trading below EMA (\u20b91639.3) showing weakness",
+        "Trading below EMA (\u20b91639.1) showing weakness",
         "RSI at 42 supporting bearish pressure"
       ],
       "news": [
@@ -264,61 +379,24 @@
       ]
     },
     {
-      "ticker": "INFY",
-      "name": "Infosys",
-      "sector": "IT",
-      "price": 1113.4,
-      "changePct": -0.14,
-      "direction": "BEARISH",
-      "confidence": 76,
-      "setup": "Trend Setup",
-      "trigger": "Below \u20b91099.4",
-      "stopLoss": "\u20b91132.9",
-      "optionIdea": "1120 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.55,
-      "rsi": 42.5,
-      "ema20": 1147.99,
-      "reasons": [
-        "Trading below EMA (\u20b91148.0) showing weakness",
-        "RSI at 43 supporting bearish pressure"
-      ],
-      "news": [
-        {
-          "ticker": "INFY",
-          "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
-          "source": "Yahoo Finance UK",
-          "time": "Fri, 18 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "INFY",
-          "headline": "Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rules Weigh on IT Stocks",
-          "source": "Kotak Neo",
-          "time": "Fri, 11 Dec 2026",
-          "sentiment": "NEGATIVE"
-        }
-      ]
-    },
-    {
       "ticker": "BHARTIARTL",
       "name": "Bharti Airtel",
       "sector": "Telecom",
-      "price": 1982.7,
-      "changePct": -1.7,
+      "price": 1990.0,
+      "changePct": -1.33,
       "direction": "BEARISH",
       "confidence": 76,
       "setup": "Trend Setup",
       "trigger": "Below \u20b91966.9",
       "stopLoss": "\u20b92022.9",
-      "optionIdea": "1980 PE",
+      "optionIdea": "2000 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.05,
-      "rsi": 33.8,
-      "ema20": 2042.01,
+      "volRatio": 1.19,
+      "rsi": 35.1,
+      "ema20": 2042.7,
       "reasons": [
-        "Trading below EMA (\u20b92042.0) showing weakness",
-        "RSI at 34 supporting bearish pressure"
+        "Trading below EMA (\u20b92042.7) showing weakness",
+        "RSI at 35 supporting bearish pressure"
       ],
       "news": [
         {
@@ -338,48 +416,11 @@
       ]
     },
     {
-      "ticker": "KOTAKBANK",
-      "name": "Kotak Mahindra Bank",
-      "sector": "Banking",
-      "price": 515.6,
-      "changePct": -1.23,
-      "direction": "BEARISH",
-      "confidence": 76,
-      "setup": "Trend Setup",
-      "trigger": "Below \u20b9511.6",
-      "stopLoss": "\u20b9521.2",
-      "optionIdea": "520 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.03,
-      "rsi": 47.1,
-      "ema20": 516.09,
-      "reasons": [
-        "Trading below EMA (\u20b9516.1) showing weakness",
-        "RSI at 47 supporting bearish pressure"
-      ],
-      "news": [
-        {
-          "ticker": "KOTAKBANK",
-          "headline": "Kotak Mahindra Bank Gets RBI Approval to Acquire Up to 9.99% Stake in IndusInd Bank Within One Year",
-          "source": "Kotak Neo",
-          "time": "Sat, 19 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "KOTAKBANK",
-          "headline": "Top stocks to watch today: Patanjali Foods, NSE, Kotak Mahindra shares in focus on Monday, Dec 21 | Full list here",
-          "source": "Livemint",
-          "time": "Mon, 21 Dec 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
-    },
-    {
       "ticker": "BAJFINANCE",
       "name": "Bajaj Finance",
       "sector": "Finance",
-      "price": 1069.8,
-      "changePct": -1.4,
+      "price": 1067.7,
+      "changePct": -1.59,
       "direction": "BEARISH",
       "confidence": 76,
       "setup": "Trend Setup",
@@ -387,11 +428,11 @@
       "stopLoss": "\u20b91087.5",
       "optionIdea": "1060 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.58,
-      "rsi": 46.1,
-      "ema20": 1086.16,
+      "volRatio": 0.68,
+      "rsi": 45.6,
+      "ema20": 1085.96,
       "reasons": [
-        "Trading below EMA (\u20b91086.2) showing weakness",
+        "Trading below EMA (\u20b91086.0) showing weakness",
         "RSI at 46 supporting bearish pressure"
       ],
       "news": [
@@ -415,95 +456,43 @@
       "ticker": "MARUTI",
       "name": "Maruti Suzuki",
       "sector": "Auto",
-      "price": 13565.0,
-      "changePct": -0.54,
+      "price": 13625.0,
+      "changePct": -0.1,
       "direction": "BEARISH",
       "confidence": 76,
       "setup": "Trend Setup",
       "trigger": "Below \u20b913502.0",
       "stopLoss": "\u20b913674.0",
-      "optionIdea": "13550 PE",
+      "optionIdea": "13600 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.84,
-      "rsi": 46.4,
-      "ema20": 13680.97,
+      "volRatio": 0.92,
+      "rsi": 49.2,
+      "ema20": 13686.69,
       "reasons": [
-        "Trading below EMA (\u20b913681.0) showing weakness",
-        "RSI at 46 supporting bearish pressure"
+        "Trading below EMA (\u20b913686.7) showing weakness",
+        "RSI at 49 supporting bearish pressure"
       ],
-      "news": [
-        {
-          "ticker": "MARUTI",
-          "headline": "Maruti Suzuki Share Price Ends Flat, Company Announces Price Hike of Upto \u20b930,000 in January 2027",
-          "source": "Kotak Neo",
-          "time": "Tue, 15 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "MARUTI",
-          "headline": "Maruti Suzuki down 3% from day's high after posting 2.8% rise in Nov sales",
-          "source": "Business Standard",
-          "time": "Tue, 01 Dec 2026",
-          "sentiment": "POSITIVE"
-        }
-      ]
-    },
-    {
-      "ticker": "NTPC",
-      "name": "NTPC",
-      "sector": "Power",
-      "price": 315.9,
-      "changePct": -0.99,
-      "direction": "BEARISH",
-      "confidence": 76,
-      "setup": "Trend Setup",
-      "trigger": "Below \u20b9313.2",
-      "stopLoss": "\u20b9318.8",
-      "optionIdea": "315 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.07,
-      "rsi": 39.9,
-      "ema20": 319.45,
-      "reasons": [
-        "Trading below EMA (\u20b9319.4) showing weakness",
-        "RSI at 40 supporting bearish pressure"
-      ],
-      "news": [
-        {
-          "ticker": "NTPC",
-          "headline": "NTPCGREEN Share Price Today - NTPC Green Energy on NSE/BSE",
-          "source": "scanx.trade",
-          "time": "Fri, 18 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "NTPC",
-          "headline": "NTPC Green Energy Corporate Actions: Latest Updates & Details",
-          "source": "Kotak Neo",
-          "time": "Thu, 17 Dec 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "POWERGRID",
       "name": "Power Grid Corp",
       "sector": "Power",
-      "price": 269.0,
-      "changePct": 0.86,
+      "price": 268.45,
+      "changePct": 0.66,
       "direction": "BULLISH",
       "confidence": 76,
       "setup": "Trend Setup",
-      "trigger": "Above \u20b9269.1",
+      "trigger": "Above \u20b9269.3",
       "stopLoss": "\u20b9265.0",
       "optionIdea": "270 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 0.53,
-      "rsi": 53.9,
-      "ema20": 266.3,
+      "volRatio": 0.6,
+      "rsi": 53.2,
+      "ema20": 266.25,
       "reasons": [
-        "Trading above EMA (\u20b9266.3) with positive bias",
-        "RSI at 54 supporting bullish momentum"
+        "Trading above EMA (\u20b9266.2) with positive bias",
+        "RSI at 53 supporting bullish momentum"
       ],
       "news": [
         {
@@ -526,8 +515,8 @@
       "ticker": "TATASTEEL",
       "name": "Tata Steel",
       "sector": "Metals",
-      "price": 160.02,
-      "changePct": -0.55,
+      "price": 159.6,
+      "changePct": -0.81,
       "direction": "BEARISH",
       "confidence": 76,
       "setup": "Trend Setup",
@@ -535,12 +524,12 @@
       "stopLoss": "\u20b9161.5",
       "optionIdea": "160 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 0.55,
-      "rsi": 45.9,
-      "ema20": 162.04,
+      "volRatio": 0.64,
+      "rsi": 44.8,
+      "ema20": 162.0,
       "reasons": [
         "Trading below EMA (\u20b9162.0) showing weakness",
-        "RSI at 46 supporting bearish pressure"
+        "RSI at 45 supporting bearish pressure"
       ],
       "news": [
         {
@@ -552,10 +541,10 @@
         },
         {
           "ticker": "TATASTEEL",
-          "headline": "Tata Steel May Rework APL Apollo Deal After Investor Backlash Over Debt and Funding Structure",
+          "headline": "Tata Steel Share Price Trades Near 52-Week Low as CEO Outlines Funding Plans for APL Apollo Acquisition",
           "source": "Kotak Neo",
-          "time": "Thu, 26 Nov 2026",
-          "sentiment": "NEUTRAL"
+          "time": "Thu, 03 Dec 2026",
+          "sentiment": "NEGATIVE"
         }
       ]
     }
@@ -588,20 +577,6 @@
       "source": "Kotak Neo",
       "time": "Mon, 07 Dec 2026",
       "sentiment": "NEUTRAL"
-    },
-    {
-      "ticker": "INFY",
-      "headline": "Infosys Limited (INFY.NS) stock price, news, quote and history",
-      "source": "Yahoo Finance UK",
-      "time": "Fri, 18 Dec 2026",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "ticker": "INFY",
-      "headline": "Infosys Share Price Falls Over 1.5% as New US H-1B Visa Wage Rules Weigh on IT Stocks",
-      "source": "Kotak Neo",
-      "time": "Fri, 11 Dec 2026",
-      "sentiment": "NEGATIVE"
     },
     {
       "ticker": "BHARTIARTL",
@@ -644,6 +619,20 @@
       "source": "Kotak Neo",
       "time": "Mon, 07 Dec 2026",
       "sentiment": "POSITIVE"
+    },
+    {
+      "ticker": "NTPC",
+      "headline": "NTPCGREEN Share Price Today - NTPC Green Energy on NSE/BSE",
+      "source": "scanx.trade",
+      "time": "Fri, 18 Dec 2026",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "ticker": "NTPC",
+      "headline": "NTPC Green Energy Corporate Actions: Latest Updates & Details",
+      "source": "Kotak Neo",
+      "time": "Thu, 17 Dec 2026",
+      "sentiment": "NEUTRAL"
     }
   ]
 }

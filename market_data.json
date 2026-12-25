@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "25 Dec 2026, 03:20 PM IST",
+  "lastUpdated": "25 Dec 2026, 04:56 PM IST",
   "totalScanned": 39,
   "stocks": [
     {
@@ -178,16 +178,16 @@
       "news": [
         {
           "ticker": "COALINDIA",
-          "headline": "MAHANADI COALFIELDS LTD Share Price",
-          "source": "Upstox",
-          "time": "Fri, 25 Dec 2026",
+          "headline": "Coal India Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date",
+          "source": "Kotak Neo",
+          "time": "Tue, 22 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "COALINDIA",
-          "headline": "Coal India Dividend: Check Dividend History, Record, Ex-Dividend & Announcement Date",
-          "source": "Kotak Neo",
-          "time": "Tue, 22 Dec 2026",
+          "headline": "MAHANADI COALFIELDS LTD Share Price",
+          "source": "Upstox",
+          "time": "Fri, 25 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -254,17 +254,17 @@
       "news": [
         {
           "ticker": "HDFCBANK",
-          "headline": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes",
+          "headline": "HDFC Bank Share Price Gains Momentum As Governance Concerns Fade And Business Performance Improves",
           "source": "Kotak Neo",
-          "time": "Wed, 09 Dec 2026",
-          "sentiment": "NEGATIVE"
+          "time": "Wed, 11 Nov 2026",
+          "sentiment": "POSITIVE"
         },
         {
           "ticker": "HDFCBANK",
-          "headline": "HDFC Bank Share Price, Stock Price Today - NSE/BSE Live",
-          "source": "NDTV Profit",
-          "time": "Thu, 17 Dec 2026",
-          "sentiment": "POSITIVE"
+          "headline": "HDFC Bank Ltd Analyst Targets Reach \u20b91,270, Not \u20b93,000",
+          "source": "Multibagg AI",
+          "time": "Fri, 25 Dec 2026",
+          "sentiment": "NEUTRAL"
         }
       ]
     },
@@ -330,16 +330,16 @@
       "news": [
         {
           "ticker": "AXISBANK",
-          "headline": "AXISBANK Share Price Today - Axis Bank on NSE/BSE",
-          "source": "scanx.trade",
+          "headline": "Axis Bank Share Price - Live NSE: AXISBANK Stock Price & Chart",
+          "source": "Upstox",
           "time": "Wed, 23 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "AXISBANK",
-          "headline": "Axis Bank Share Price - Live NSE: AXISBANK Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Wed, 23 Dec 2026",
+          "headline": "AXISBANK Share Price Today - Axis Bank Stock Analysis",
+          "source": "Equitypandit",
+          "time": "Mon, 21 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -518,14 +518,14 @@
           "ticker": "BHARTIARTL",
           "headline": "BHARTIARTL Share Price Today - Bharti Airtel on NSE/BSE",
           "source": "scanx.trade",
-          "time": "Thu, 01 Jan 1970",
+          "time": "Tue, 22 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "BHARTIARTL",
           "headline": "Jio Platforms Share Price",
           "source": "Upstox",
-          "time": "Thu, 01 Jan 1970",
+          "time": "Thu, 24 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -585,17 +585,17 @@
     },
     {
       "ticker": "HDFCBANK",
-      "headline": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes",
+      "headline": "HDFC Bank Share Price Gains Momentum As Governance Concerns Fade And Business Performance Improves",
       "source": "Kotak Neo",
-      "time": "Wed, 09 Dec 2026",
-      "sentiment": "NEGATIVE"
+      "time": "Wed, 11 Nov 2026",
+      "sentiment": "POSITIVE"
     },
     {
       "ticker": "HDFCBANK",
-      "headline": "HDFC Bank Share Price, Stock Price Today - NSE/BSE Live",
-      "source": "NDTV Profit",
-      "time": "Thu, 17 Dec 2026",
-      "sentiment": "POSITIVE"
+      "headline": "HDFC Bank Ltd Analyst Targets Reach \u20b91,270, Not \u20b93,000",
+      "source": "Multibagg AI",
+      "time": "Fri, 25 Dec 2026",
+      "sentiment": "NEUTRAL"
     },
     {
       "ticker": "ICICIBANK",

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "28 Dec 2026, 04:17 PM IST",
+  "lastUpdated": "28 Dec 2026, 06:25 PM IST",
   "totalScanned": 39,
   "stocks": [
     {
@@ -339,7 +339,7 @@
           "ticker": "HDFCBANK",
           "headline": "HDFC Bank Stock Splits: Check Stock Splits History, Ratio, Face Value & Split Date",
           "source": "Kotak Neo",
-          "time": "Thu, 24 Dec 2026",
+          "time": "Wed, 23 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -375,10 +375,10 @@
         },
         {
           "ticker": "TRENT",
-          "headline": "Trent Ltd Share Price Today,, TRENT Share Price NSE, BSE",
-          "source": "Business Today",
-          "time": "Thu, 24 Dec 2026",
-          "sentiment": "NEUTRAL"
+          "headline": "Trent Share Price Surges Over 4% to Hit a Fresh 52-Week High; What Is Driving the Tata Group Stock?",
+          "source": "Kotak Neo",
+          "time": "Wed, 02 Dec 2026",
+          "sentiment": "POSITIVE"
         }
       ]
     },
@@ -449,8 +449,8 @@
         },
         {
           "ticker": "WIPRO",
-          "headline": "Wipro Share Price",
-          "source": "Upstox",
+          "headline": "Wipro Ltd. Share Price Today - Wipro Ltd. Stock Price Live NSE/BSE",
+          "source": "CNBC TV18",
           "time": "Thu, 24 Dec 2026",
           "sentiment": "NEUTRAL"
         }
@@ -516,17 +516,17 @@
       "news": [
         {
           "ticker": "BAJFINANCE",
-          "headline": "Bajaj Finance Ltd. Share Price Today - Bajaj Finance Ltd. Stock Price Live NSE/BSE",
-          "source": "CNBC TV18",
-          "time": "Mon, 28 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "BAJFINANCE",
           "headline": "Bajaj Finserv Share Price Today, Bajaj Finserv Stock Price Live NSE/BSE Updates",
           "source": "The Economic Times",
           "time": "Wed, 23 Dec 2026",
           "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "BAJFINANCE",
+          "headline": "Bajaj Finance Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
+          "time": "Wed, 23 Dec 2026",
+          "sentiment": "POSITIVE"
         }
       ]
     },
@@ -553,15 +553,15 @@
       "news": [
         {
           "ticker": "MARUTI",
-          "headline": "Maruti Suzuki Share Price",
-          "source": "Upstox",
-          "time": "Thu, 24 Dec 2026",
+          "headline": "Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Maruti Suzuki, Can Fin Homes and BLS Inte",
+          "source": "The Economic Times",
+          "time": "Wed, 23 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "MARUTI",
-          "headline": "Stocks in news: NSE, BSE, L&T, Vedanta Aluminium, Jio Financial, Maruti Suzuki, Can Fin Homes and BLS Inte",
-          "source": "The Economic Times",
+          "headline": "Maruti Suzuki shares dip as fire incident may hurt production by 35k units",
+          "source": "Business Standard",
           "time": "Wed, 23 Dec 2026",
           "sentiment": "NEUTRAL"
         }
@@ -580,7 +580,7 @@
       "ticker": "HDFCBANK",
       "headline": "HDFC Bank Stock Splits: Check Stock Splits History, Ratio, Face Value & Split Date",
       "source": "Kotak Neo",
-      "time": "Thu, 24 Dec 2026",
+      "time": "Wed, 23 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
@@ -641,17 +641,17 @@
     },
     {
       "ticker": "BAJFINANCE",
-      "headline": "Bajaj Finance Ltd. Share Price Today - Bajaj Finance Ltd. Stock Price Live NSE/BSE",
-      "source": "CNBC TV18",
-      "time": "Mon, 28 Dec 2026",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "ticker": "BAJFINANCE",
       "headline": "Bajaj Finserv Share Price Today, Bajaj Finserv Stock Price Live NSE/BSE Updates",
       "source": "The Economic Times",
       "time": "Wed, 23 Dec 2026",
       "sentiment": "NEUTRAL"
+    },
+    {
+      "ticker": "BAJFINANCE",
+      "headline": "Bajaj Finance Share Price, Stock Price Today - NSE/BSE Live",
+      "source": "NDTV Profit",
+      "time": "Wed, 23 Dec 2026",
+      "sentiment": "POSITIVE"
     }
   ]
 }

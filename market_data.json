@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "29 Dec 2026, 03:53 PM IST",
+  "lastUpdated": "29 Dec 2026, 05:44 PM IST",
   "totalScanned": 39,
   "stocks": [
     {
@@ -292,10 +292,10 @@
       "news": [
         {
           "ticker": "DLF",
-          "headline": "DLF Ltd.",
+          "headline": "DLF Share Price, DLF Stock Price, DLF Ltd. Stock Price, Share Price, Live BSE/NSE, DLF Ltd. Bids Offers. Buy/Sell DLF Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
           "source": "Moneycontrol.com",
           "time": "Mon, 28 Dec 2026",
-          "sentiment": "NEUTRAL"
+          "sentiment": "POSITIVE"
         },
         {
           "ticker": "DLF",
@@ -606,8 +606,8 @@
     },
     {
       "ticker": "ICICIBANK",
-      "headline": "ICICI Bank Limited (ICICIBANK.NS) stock price, news, quote and history",
-      "source": "Yahoo Finance UK",
+      "headline": "ICICIBANK Outlook for the Week (December 28, 2026 \u2013 January 01, 2027)",
+      "source": "Equitypandit",
       "time": "Thu, 24 Dec 2026",
       "sentiment": "NEUTRAL"
     },
@@ -641,17 +641,17 @@
     },
     {
       "ticker": "SBIN",
+      "headline": "Nifty PSU Bank tanks 2% amid cybersecurity woes; PNB, Canara Bank down 3%",
+      "source": "Business Standard",
+      "time": "Tue, 29 Dec 2026",
+      "sentiment": "NEUTRAL"
+    },
+    {
+      "ticker": "SBIN",
       "headline": "State Bank of India Share Price, Stock Price Today - NSE/BSE Live",
       "source": "NDTV Profit",
       "time": "Fri, 25 Dec 2026",
       "sentiment": "POSITIVE"
-    },
-    {
-      "ticker": "SBIN",
-      "headline": "SBIN Outlook for the Week (December 28, 2026 \u2013 January 01, 2027)",
-      "source": "Equitypandit",
-      "time": "Thu, 24 Dec 2026",
-      "sentiment": "NEUTRAL"
     }
   ]
 }

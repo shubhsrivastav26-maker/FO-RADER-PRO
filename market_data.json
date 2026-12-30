@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "30 Dec 2026, 03:44 PM IST",
+  "lastUpdated": "30 Dec 2026, 05:12 PM IST",
   "totalScanned": 39,
   "stocks": [
     {
@@ -15,12 +15,12 @@
       "stopLoss": "\u20b9410.2",
       "optionIdea": "410 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 1.74,
+      "volRatio": 1.43,
       "rsi": 60.1,
       "ema20": 401.98,
       "reasons": [
         "Trading above EMA (\u20b9402.0) with positive bias",
-        "Volume 1.7x vs recent average",
+        "Volume 1.4x vs recent average",
         "Tight range compression before potential expansion",
         "RSI at 60 supporting bullish momentum"
       ],
@@ -42,82 +42,6 @@
       ]
     },
     {
-      "ticker": "HDFCBANK",
-      "name": "HDFC Bank",
-      "sector": "Banking",
-      "price": 831.8,
-      "changePct": -2.23,
-      "direction": "BEARISH",
-      "confidence": 88,
-      "setup": "Volume Surge",
-      "trigger": "Below \u20b9830.9",
-      "stopLoss": "\u20b9855.4",
-      "optionIdea": "830 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.24,
-      "rsi": 30.0,
-      "ema20": 863.09,
-      "reasons": [
-        "Trading below EMA (\u20b9863.1) showing weakness",
-        "Volume 1.2x vs recent average",
-        "RSI at 30 supporting bearish pressure"
-      ],
-      "news": [
-        {
-          "ticker": "HDFCBANK",
-          "headline": "HDFC Bank Share Price, Stock Price Today - NSE/BSE Live",
-          "source": "NDTV Profit",
-          "time": "Fri, 25 Dec 2026",
-          "sentiment": "POSITIVE"
-        },
-        {
-          "ticker": "HDFCBANK",
-          "headline": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes",
-          "source": "Kotak Neo",
-          "time": "Wed, 09 Dec 2026",
-          "sentiment": "NEGATIVE"
-        }
-      ]
-    },
-    {
-      "ticker": "ICICIBANK",
-      "name": "ICICI Bank",
-      "sector": "Banking",
-      "price": 1612.0,
-      "changePct": -1.83,
-      "direction": "BEARISH",
-      "confidence": 88,
-      "setup": "Volume Surge",
-      "trigger": "Below \u20b91612.0",
-      "stopLoss": "\u20b91659.0",
-      "optionIdea": "1620 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.39,
-      "rsi": 36.6,
-      "ema20": 1646.44,
-      "reasons": [
-        "Trading below EMA (\u20b91646.4) showing weakness",
-        "Volume 1.4x vs recent average",
-        "RSI at 37 supporting bearish pressure"
-      ],
-      "news": [
-        {
-          "ticker": "ICICIBANK",
-          "headline": "ICICI Bank Share Price - Live NSE: ICICIBANK Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Tue, 29 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "ICICIBANK",
-          "headline": "ICICIBANK Outlook for the Week (December 28, 2026 \u2013 January 01, 2027)",
-          "source": "Equitypandit",
-          "time": "Thu, 24 Dec 2026",
-          "sentiment": "NEUTRAL"
-        }
-      ]
-    },
-    {
       "ticker": "KOTAKBANK",
       "name": "Kotak Mahindra Bank",
       "sector": "Banking",
@@ -130,12 +54,12 @@
       "stopLoss": "\u20b9525.2",
       "optionIdea": "510 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 2.95,
+      "volRatio": 1.98,
       "rsi": 40.0,
       "ema20": 515.21,
       "reasons": [
         "Trading below EMA (\u20b9515.2) showing weakness",
-        "Volume 2.9x vs recent average",
+        "Volume 2.0x vs recent average",
         "RSI at 40 supporting bearish pressure"
       ],
       "news": [
@@ -168,12 +92,12 @@
       "stopLoss": "\u20b91078.0",
       "optionIdea": "1120 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 4.12,
+      "volRatio": 3.05,
       "rsi": 56.6,
       "ema20": 1088.77,
       "reasons": [
         "Trading above EMA (\u20b91088.8) with positive bias",
-        "Volume 4.1x vs recent average",
+        "Volume 3.1x vs recent average",
         "RSI at 57 supporting bullish momentum"
       ],
       "news": [
@@ -206,12 +130,12 @@
       "stopLoss": "\u20b9320.6",
       "optionIdea": "310 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 3.23,
+      "volRatio": 2.25,
       "rsi": 41.9,
       "ema20": 320.49,
       "reasons": [
         "Trading below EMA (\u20b9320.5) showing weakness",
-        "Volume 3.2x vs recent average",
+        "Volume 2.3x vs recent average",
         "RSI at 42 supporting bearish pressure"
       ],
       "news": [
@@ -244,12 +168,12 @@
       "stopLoss": "\u20b9264.5",
       "optionIdea": "275 CE",
       "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 3.03,
+      "volRatio": 2.08,
       "rsi": 57.1,
       "ema20": 269.08,
       "reasons": [
         "Trading above EMA (\u20b9269.1) with positive bias",
-        "Volume 3.0x vs recent average",
+        "Volume 2.1x vs recent average",
         "RSI at 57 supporting bullish momentum"
       ],
       "news": [
@@ -282,7 +206,7 @@
       "stopLoss": "\u20b9906.2",
       "optionIdea": "880 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 2.19,
+      "volRatio": 2.18,
       "rsi": 28.4,
       "ema20": 914.61,
       "reasons": [
@@ -320,12 +244,12 @@
       "stopLoss": "\u20b91326.9",
       "optionIdea": "1280 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.38,
+      "volRatio": 1.21,
       "rsi": 29.4,
       "ema20": 1314.83,
       "reasons": [
         "Trading below EMA (\u20b91314.8) showing weakness",
-        "Volume 1.4x vs recent average",
+        "Volume 1.2x vs recent average",
         "RSI at 29 supporting bearish pressure"
       ],
       "news": [
@@ -346,44 +270,6 @@
       ]
     },
     {
-      "ticker": "HAL",
-      "name": "Hindustan Aeronautics",
-      "sector": "Defence",
-      "price": 5247.5,
-      "changePct": -3.75,
-      "direction": "BEARISH",
-      "confidence": 88,
-      "setup": "Volume Surge",
-      "trigger": "Below \u20b95247.5",
-      "stopLoss": "\u20b95485.0",
-      "optionIdea": "5250 PE",
-      "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.43,
-      "rsi": 40.5,
-      "ema20": 5503.37,
-      "reasons": [
-        "Trading below EMA (\u20b95503.4) showing weakness",
-        "Volume 1.4x vs recent average",
-        "RSI at 41 supporting bearish pressure"
-      ],
-      "news": [
-        {
-          "ticker": "HAL",
-          "headline": "HAL Share Price",
-          "source": "Upstox",
-          "time": "Tue, 29 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "HAL",
-          "headline": "HAL Stock Price Hits Fresh 52-Week High of \u20b95,430.50 Amid Defence Order Prospects and Manufacturing Expansion",
-          "source": "Kotak Neo",
-          "time": "Tue, 01 Dec 2026",
-          "sentiment": "POSITIVE"
-        }
-      ]
-    },
-    {
       "ticker": "DLF",
       "name": "DLF",
       "sector": "Realty",
@@ -396,12 +282,12 @@
       "stopLoss": "\u20b9791.8",
       "optionIdea": "770 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 3.01,
+      "volRatio": 2.49,
       "rsi": 41.4,
       "ema20": 791.45,
       "reasons": [
         "Trading below EMA (\u20b9791.4) showing weakness",
-        "Volume 3.0x vs recent average",
+        "Volume 2.5x vs recent average",
         "RSI at 41 supporting bearish pressure"
       ],
       "news": [
@@ -422,44 +308,6 @@
       ]
     },
     {
-      "ticker": "INDUSINDBK",
-      "name": "IndusInd Bank",
-      "sector": "Banking",
-      "price": 1020.0,
-      "changePct": 3.24,
-      "direction": "BULLISH",
-      "confidence": 88,
-      "setup": "Volume Surge",
-      "trigger": "Above \u20b91020.0",
-      "stopLoss": "\u20b9985.7",
-      "optionIdea": "1020 CE",
-      "strategy": "Long Call / Bull Call Spread",
-      "volRatio": 1.29,
-      "rsi": 60.2,
-      "ema20": 984.49,
-      "reasons": [
-        "Trading above EMA (\u20b9984.5) with positive bias",
-        "Volume 1.3x vs recent average",
-        "RSI at 60 supporting bullish momentum"
-      ],
-      "news": [
-        {
-          "ticker": "INDUSINDBK",
-          "headline": "IndusInd Bank Share Price - Live NSE: INDUSINDBK Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Tue, 29 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "INDUSINDBK",
-          "headline": "IndusInd Bank Shares Soar 4% as Banking Stocks Attract Buying",
-          "source": "Equitypandit",
-          "time": "Wed, 09 Dec 2026",
-          "sentiment": "POSITIVE"
-        }
-      ]
-    },
-    {
       "ticker": "CHOLAFIN",
       "name": "Cholamandalam Inv",
       "sector": "Finance",
@@ -472,12 +320,12 @@
       "stopLoss": "\u20b91764.2",
       "optionIdea": "1720 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.8,
+      "volRatio": 1.69,
       "rsi": 34.3,
       "ema20": 1753.43,
       "reasons": [
         "Trading below EMA (\u20b91753.4) showing weakness",
-        "Volume 1.8x vs recent average",
+        "Volume 1.7x vs recent average",
         "RSI at 34 supporting bearish pressure"
       ],
       "news": [
@@ -510,12 +358,12 @@
       "stopLoss": "\u20b91231.9",
       "optionIdea": "1220 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 2.01,
+      "volRatio": 1.86,
       "rsi": 10.3,
       "ema20": 1269.11,
       "reasons": [
         "Trading below EMA (\u20b91269.1) showing weakness",
-        "Volume 2.0x vs recent average"
+        "Volume 1.9x vs recent average"
       ],
       "news": [
         {
@@ -535,39 +383,187 @@
       ]
     },
     {
-      "ticker": "M&M",
-      "name": "Mahindra & Mahindra",
-      "sector": "Auto",
-      "price": 3402.9,
-      "changePct": -1.57,
+      "ticker": "SUNPHARMA",
+      "name": "Sun Pharma",
+      "sector": "Pharma",
+      "price": 2206.2,
+      "changePct": 1.79,
+      "direction": "BULLISH",
+      "confidence": 80,
+      "setup": "Volume Surge",
+      "trigger": "Above \u20b92206.2",
+      "stopLoss": "\u20b92135.8",
+      "optionIdea": "2200 CE",
+      "strategy": "Long Call / Bull Call Spread",
+      "volRatio": 1.3,
+      "rsi": 82.5,
+      "ema20": 2078.42,
+      "reasons": [
+        "Trading above EMA (\u20b92078.4) with positive bias",
+        "Volume 1.3x vs recent average"
+      ],
+      "news": [
+        {
+          "ticker": "SUNPHARMA",
+          "headline": "Sun Pharmaceutical Industries Ltd. Share Price Live Today",
+          "source": "CNBC TV18",
+          "time": "Thu, 24 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "SUNPHARMA",
+          "headline": "Sun Pharmaceutical Industries Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
+          "time": "Sat, 19 Dec 2026",
+          "sentiment": "POSITIVE"
+        }
+      ]
+    },
+    {
+      "ticker": "TATASTEEL",
+      "name": "Tata Steel",
+      "sector": "Metals",
+      "price": 155.07,
+      "changePct": -1.82,
       "direction": "BEARISH",
       "confidence": 80,
       "setup": "Volume Surge",
-      "trigger": "Below \u20b93402.9",
-      "stopLoss": "\u20b93514.9",
-      "optionIdea": "3400 PE",
+      "trigger": "Below \u20b9152.2",
+      "stopLoss": "\u20b9160.0",
+      "optionIdea": "155 PE",
       "strategy": "Long Put / Bear Put Spread",
-      "volRatio": 1.37,
-      "rsi": 54.4,
-      "ema20": 3460.09,
+      "volRatio": 2.27,
+      "rsi": 21.7,
+      "ema20": 160.62,
       "reasons": [
-        "Trading below EMA (\u20b93460.1) showing weakness",
+        "Trading below EMA (\u20b9160.6) showing weakness",
+        "Volume 2.3x vs recent average"
+      ],
+      "news": [
+        {
+          "ticker": "TATASTEEL",
+          "headline": "Tata Steel Share Price Trades Near 52-Week Low as CEO Outlines Funding Plans for APL Apollo Acquisition",
+          "source": "Kotak Neo",
+          "time": "Thu, 03 Dec 2026",
+          "sentiment": "NEGATIVE"
+        },
+        {
+          "ticker": "TATASTEEL",
+          "headline": "Tata Steel spurts 3% in Muhurat trading session post steady Q2 earnings",
+          "source": "Business Standard",
+          "time": "Sun, 08 Nov 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
+    },
+    {
+      "ticker": "ASHOKLEY",
+      "name": "Ashok Leyland",
+      "sector": "Auto",
+      "price": 130.9,
+      "changePct": -2.5,
+      "direction": "BEARISH",
+      "confidence": 80,
+      "setup": "Volume Surge",
+      "trigger": "Below \u20b9130.7",
+      "stopLoss": "\u20b9136.9",
+      "optionIdea": "130 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 1.82,
+      "rsi": 15.6,
+      "ema20": 144.14,
+      "reasons": [
+        "Trading below EMA (\u20b9144.1) showing weakness",
+        "Volume 1.8x vs recent average"
+      ],
+      "news": [
+        {
+          "ticker": "ASHOKLEY",
+          "headline": "Ashok Leyland Limited (ASHOKLEY.NS) Stock Price, News, Quote & History",
+          "source": "Yahoo! Finance Canada",
+          "time": "Thu, 24 Dec 2026",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "ASHOKLEY",
+          "headline": "Ashok Leyland Ltd. Share Price Today - Ashok Leyland Ltd. Stock Price Live NSE/BSE",
+          "source": "CNBC TV18",
+          "time": "Thu, 24 Dec 2026",
+          "sentiment": "NEUTRAL"
+        }
+      ]
+    },
+    {
+      "ticker": "ONGC",
+      "name": "ONGC",
+      "sector": "Energy",
+      "price": 219.55,
+      "changePct": 1.64,
+      "direction": "BULLISH",
+      "confidence": 80,
+      "setup": "Volume Surge",
+      "trigger": "Above \u20b9219.6",
+      "stopLoss": "\u20b9212.9",
+      "optionIdea": "220 CE",
+      "strategy": "Long Call / Bull Call Spread",
+      "volRatio": 1.36,
+      "rsi": 44.5,
+      "ema20": 218.88,
+      "reasons": [
+        "Trading above EMA (\u20b9218.9) with positive bias",
         "Volume 1.4x vs recent average"
       ],
       "news": [
         {
-          "ticker": "M&M",
-          "headline": "Tech Mahindra Share Price - Live NSE: TECHM Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Mon, 28 Dec 2026",
-          "sentiment": "NEUTRAL"
+          "ticker": "ONGC",
+          "headline": "Oil & Natural Gas Corpn Share Price, Stock Price Today - NSE/BSE Live",
+          "source": "NDTV Profit",
+          "time": "Fri, 25 Dec 2026",
+          "sentiment": "POSITIVE"
         },
         {
-          "ticker": "M&M",
-          "headline": "MHRIL Share Price Today - Mahindra Holidays on NSE/BSE",
-          "source": "scanx.trade",
-          "time": "Tue, 29 Dec 2026",
+          "ticker": "ONGC",
+          "headline": "Oil and Natural Gas (NSEI:ONGC) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "time": "Sat, 26 Dec 2026",
           "sentiment": "NEUTRAL"
+        }
+      ]
+    },
+    {
+      "ticker": "JIOFIN",
+      "name": "Jio Financial Services",
+      "sector": "Finance",
+      "price": 197.36,
+      "changePct": -2.11,
+      "direction": "BEARISH",
+      "confidence": 80,
+      "setup": "Volume Surge",
+      "trigger": "Below \u20b9194.3",
+      "stopLoss": "\u20b9204.9",
+      "optionIdea": "195 PE",
+      "strategy": "Long Put / Bear Put Spread",
+      "volRatio": 2.2,
+      "rsi": 16.5,
+      "ema20": 209.08,
+      "reasons": [
+        "Trading below EMA (\u20b9209.1) showing weakness",
+        "Volume 2.2x vs recent average"
+      ],
+      "news": [
+        {
+          "ticker": "JIOFIN",
+          "headline": "Jio Financial falls 3.5% after Jio Payments Bank cybersecurity incident",
+          "source": "Business Standard",
+          "time": "Wed, 30 Dec 2026",
+          "sentiment": "NEGATIVE"
+        },
+        {
+          "ticker": "JIOFIN",
+          "headline": "Jio Financial Services shares hit 52-week low on confirming cyber incident at Jio Payments Bank",
+          "source": "Upstox",
+          "time": "Wed, 30 Dec 2026",
+          "sentiment": "NEGATIVE"
         }
       ]
     }
@@ -640,12 +636,12 @@
       "ticker": "TCS",
       "headline": "Tata Consultancy Services (NSEI:TCS) - Stock Analysis",
       "source": "Simply Wall St",
-      "time": "Sun, 27 Dec 2026",
+      "time": "Mon, 28 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "SBIN",
-      "headline": "SBI Share Price - Live NSE: SBIN Stock Price & Chart",
+      "headline": "Bank of India Share Price - Live NSE: BANKINDIA Stock Price & Chart",
       "source": "Upstox",
       "time": "Tue, 29 Dec 2026",
       "sentiment": "NEUTRAL"

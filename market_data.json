@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "01 Jan 2027, 04:08 PM IST",
+  "lastUpdated": "01 Jan 2027, 05:58 PM IST",
   "totalScanned": 39,
   "stocks": [
     {
@@ -218,14 +218,14 @@
           "ticker": "HCLTECH",
           "headline": "HCL Technologies Share Price - Live NSE: HCLTECH Stock Price & Chart",
           "source": "Upstox",
-          "time": "Thu, 01 Jan 1970",
+          "time": "Mon, 28 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "HCLTECH",
           "headline": "EverestIMS Technologies Ltd Share Price",
           "source": "Business Today",
-          "time": "Thu, 01 Jan 1970",
+          "time": "Thu, 31 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -330,17 +330,17 @@
       "news": [
         {
           "ticker": "ONGC",
-          "headline": "ONGC Share Price on Investors\u2019 Radar After Overseas Investment Arm Establishes Wholly Owned US Entity",
-          "source": "Kotak Neo",
-          "time": "Wed, 23 Dec 2026",
-          "sentiment": "NEUTRAL"
-        },
-        {
-          "ticker": "ONGC",
           "headline": "Oil & Natural Gas Corpn Share Price, Stock Price Today - NSE/BSE Live",
           "source": "NDTV Profit",
           "time": "Fri, 25 Dec 2026",
           "sentiment": "POSITIVE"
+        },
+        {
+          "ticker": "ONGC",
+          "headline": "Oil and Natural Gas (NSEI:ONGC) Stock Forecast & Analyst Predictions",
+          "source": "Simply Wall St",
+          "time": "Sat, 26 Dec 2026",
+          "sentiment": "NEUTRAL"
         }
       ]
     },
@@ -369,7 +369,7 @@
           "ticker": "KOTAKBANK",
           "headline": "Bandhan Bank Share Price - Live NSE: BANDHANBNK Stock Price & Chart",
           "source": "Upstox",
-          "time": "Thu, 01 Jan 1970",
+          "time": "Thu, 31 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
@@ -443,14 +443,14 @@
           "ticker": "SBIN",
           "headline": "SBI Share Price - Live NSE: SBIN Stock Price & Chart",
           "source": "Upstox",
-          "time": "Thu, 01 Jan 1970",
+          "time": "Wed, 30 Dec 2026",
           "sentiment": "NEUTRAL"
         },
         {
           "ticker": "SBIN",
           "headline": "SBIN Share Price Today - State Bank of India on NSE/BSE",
           "source": "scanx.trade",
-          "time": "Thu, 01 Jan 1970",
+          "time": "Tue, 29 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -522,9 +522,9 @@
         },
         {
           "ticker": "NTPC",
-          "headline": "Tata Power Share Price - Live NSE: TATAPOWER Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Tue, 29 Dec 2026",
+          "headline": "NTPC Limited (NTPC.NS) Stock Price, News, Quote & History",
+          "source": "Yahoo! Finance Canada",
+          "time": "Thu, 24 Dec 2026",
           "sentiment": "NEUTRAL"
         }
       ]
@@ -552,22 +552,36 @@
       "news": [
         {
           "ticker": "TATASTEEL",
+          "headline": "JSW Steel Share Price - Live NSE: JSWSTEEL Stock Price & Chart",
+          "source": "Upstox",
+          "time": "Fri, 01 Jan 2027",
+          "sentiment": "NEUTRAL"
+        },
+        {
+          "ticker": "TATASTEEL",
           "headline": "Tata Steel Share Price, Stock Price Today - NSE/BSE Live",
           "source": "NDTV Profit",
           "time": "Mon, 28 Dec 2026",
           "sentiment": "POSITIVE"
-        },
-        {
-          "ticker": "TATASTEEL",
-          "headline": "JSW Steel Share Price - Live NSE: JSWSTEEL Stock Price & Chart",
-          "source": "Upstox",
-          "time": "Wed, 30 Dec 2026",
-          "sentiment": "NEUTRAL"
         }
       ]
     }
   ],
   "newsFeed": [
+    {
+      "ticker": "RELIANCE",
+      "headline": "Reliance Industries Share Price Gains as RIL Agrees to Pay \u20b916,371 Crore to Settle KG Basin Gas Dispute",
+      "source": "Kotak Neo",
+      "time": "Fri, 11 Dec 2026",
+      "sentiment": "POSITIVE"
+    },
+    {
+      "ticker": "RELIANCE",
+      "headline": "Bell-ringing ceremony marks the stock market debut of Jio Platforms Limited",
+      "source": "Facebook",
+      "time": "Tue, 27 Oct 2026",
+      "sentiment": "NEUTRAL"
+    },
     {
       "ticker": "HDFCBANK",
       "headline": "Stocks in news: HDFC Bank, Cupid, Lupin, Divi\u2019s Labs, PNB, Axis Bank and Adani Energy",
@@ -614,14 +628,14 @@
       "ticker": "SBIN",
       "headline": "SBI Share Price - Live NSE: SBIN Stock Price & Chart",
       "source": "Upstox",
-      "time": "Thu, 01 Jan 1970",
+      "time": "Wed, 30 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
       "ticker": "SBIN",
       "headline": "SBIN Share Price Today - State Bank of India on NSE/BSE",
       "source": "scanx.trade",
-      "time": "Thu, 01 Jan 1970",
+      "time": "Tue, 29 Dec 2026",
       "sentiment": "NEUTRAL"
     },
     {
@@ -636,20 +650,6 @@
       "headline": "L&T Share Price Rises Over 1% After Nvidia Acquires 14% Stake in AI Subsidiary for \u20b9218.6 Crore",
       "source": "Kotak Neo",
       "time": "Tue, 15 Dec 2026",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "ticker": "AXISBANK",
-      "headline": "AXISBANK Share Price Today - Axis Bank on NSE/BSE",
-      "source": "scanx.trade",
-      "time": "Wed, 30 Dec 2026",
-      "sentiment": "NEUTRAL"
-    },
-    {
-      "ticker": "AXISBANK",
-      "headline": "Axis Bank Share Price - Live NSE: AXISBANK Stock Price & Chart",
-      "source": "Upstox",
-      "time": "Wed, 30 Dec 2026",
       "sentiment": "NEUTRAL"
     }
   ]
